@@ -34,7 +34,8 @@ gets worked through over time.
 | Date | Topic | Shareable file | Live-deploy file | Notes |
 |---|---|---|---|---|
 | 2026-12-03 | Why Do I Feel Dizzy? Common Causes of Vertigo | `blog/2026-12-03-why-do-i-feel-dizzy.html` | *(not deployed)* | **Do not deploy as-is** — this duplicates content already on the live `/vertigo-balance/` page in depth. WhatsApp-shared only. |
-| 2026-12-03 | Stop Using Cotton Buds — Ear Wax: Myths, When to Leave It, When to Remove It | `blog/2026-12-03-earwax-cotton-buds.html` | `cloudflare-deploy/blog/earwax-cotton-buds/index.html` | First post wired into `cloudflare-deploy/blog/index.html`. Ready to deploy per `cloudflare-deploy/README.md`. |
+| 2026-12-03 | Stop Using Cotton Buds — Ear Wax: Myths, When to Leave It, When to Remove It | `blog/2026-12-03-earwax-cotton-buds.html` | `cloudflare-deploy/blog/earwax-cotton-buds/index.html` | **Live** at drbibinent.com/blog/earwax-cotton-buds/ (deployed via the Cloudflare Workers API, not Pages — see note below). |
+| 2026-12-03 | Winter ENT Care — Ear, Nose &amp; Throat Health in Cold Weather (written fully in Malayalam, Onmanorama-style) | `blog/2026-12-03-shaithyakalam-ent-care.html` (Artifact: https://claude.ai/artifact/6Z4mfhccK4BwgJ4eooZWDB) | *(not yet deployed)* | **Malayalam needs Dr. Bibin's sign-off before any public sharing** — flagged on-page with a draft notice. Not duplicated elsewhere on the site. Ready to deploy once approved. |
 
 ### Suggested topics not yet covered (from the SEO audit's content-gap list)
 
