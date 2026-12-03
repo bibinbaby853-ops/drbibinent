@@ -65,6 +65,51 @@ education only, not a pointer to where to consult him.
 these articles stand alone as health education, not a funnel into service
 pages. The `References` citation section on `winter-ent-care` (NHS sources
 for the medical claims) is kept; that's sourcing, not cross-promotion.
+Note the Journal's own `.j-related` sections (added later, see below) link
+only to *other Journal articles* and the Journal index, never to a paid
+service page — that distinction is what the restriction is actually about,
+not cross-links in general.
+
+**NMC compliance audit (3 Dec 2026)** — checked against the NMC's official
+notice text and secondary reporting (the guideline's own PDF, Medical
+Dialogues' coverage of the photograph/testimonial/paid-ranking provisions,
+and Reg 6.1.1/6.1.2 of the 2002 Code of Ethics Regulations, which the
+guideline incorporates by reference), now that the Journal has grown
+(`earwax-cotton-buds`, `winter-ent-care`, `vestibular-migraine`, 3 category
+pages, author page) and the main site (`cloudflare-deploy/site/`) was
+reframed to lead with conditions rather than surgery:
+- ✅ No patient testimonials, no "best/No.1/guaranteed/success rate" boast
+  language, no discount or urgency ("limited slots", "book now") copy
+  anywhere on the Journal or the main site — checked by grep across both.
+- ✅ Reg 6.1.1's "shall not boast of cases, operations, cures" — the one
+  "highly successful" phrase on `voice-swallowing/index.html` describes
+  general early-laryngeal-cancer treatment outcomes (a factual clinical
+  point), not Dr. Bibin's personal results, so it doesn't read as boasting.
+- ✅ Doctor disclosure (name, qualifications, registration number 66908,
+  KSMC) present on every Journal page and every main-site page's footer,
+  plus in structured data — satisfies the "RMP must disclose identity and
+  registration on electronic media" requirement.
+- ✅ Appointment CTAs (WhatsApp/call/directions) only appear on the
+  homepage and the 8 service/procedure pages, never on a Journal article —
+  consistent with treating the homepage and service pages as the
+  institution's own factual listing (permitted) and the Journal as pure
+  health education (where a CTA would risk converting it into
+  solicitation, per §8.3.ii).
+- ⚠️ **Open item, not yet fixed:** the main site's `og:image`/`twitter:image`
+  (homepage and all 8 procedure pages) still points to Dr. Bibin's personal
+  photo (`images/dr-bibin-og.jpg`), so sharing any of those links still
+  surfaces his photo in the preview card — the same pattern that was
+  deliberately removed from the Journal's share cards on 3 Dec 2026. The
+  guideline's photo restriction is conditional on the use being
+  self-advertisement/solicitation rather than plain identification, so this
+  isn't a clear-cut violation, but it's inconsistent with the privacy
+  preference already applied to the Journal. Flagged for Dr. Bibin's
+  decision rather than changed unilaterally, since fixing it means
+  generating new branded share-card images for 9 pages.
+- Not addressed by this audit (no occurrence found, so nothing to fix):
+  AI-generated promotional content, paid platform rankings, patient
+  referral commissions — none of these apply to a static, self-hosted site
+  with no third-party directory listing involved.
 
 ## Review checklist (every post, before it's shared)
 
