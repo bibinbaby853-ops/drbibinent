@@ -87,6 +87,7 @@ gets worked through over time.
 | 2026-12-03 | Why Do I Feel Dizzy? Common Causes of Vertigo | `blog/2026-12-03-why-do-i-feel-dizzy.html` | *(not deployed)* | **Do not deploy as-is** — this duplicates content already on the live `/vertigo-balance/` page in depth. WhatsApp-shared only. |
 | 2026-12-03 | Stop Using Cotton Buds — Ear Wax: Myths, When to Leave It, When to Remove It | `blog/2026-12-03-earwax-cotton-buds.html` | `cloudflare-deploy/blog/earwax-cotton-buds/index.html` | **Live** at drbibinent.com/blog/earwax-cotton-buds/ (deployed via the Cloudflare Workers API, not Pages — see note below). |
 | 2026-12-03 | Winter ENT Care — Ear, Nose &amp; Throat Health in Cold Weather (written fully in Malayalam, Onmanorama-style) | `blog/2026-12-03-shaithyakalam-ent-care.html` (Artifact: https://claude.ai/artifact/6Z4mfhccK4BwgJ4eooZWDB) | `cloudflare-deploy/blog/winter-ent-care/index.html` | **Live** at drbibinent.com/blog/winter-ent-care/. Approved and deployed by Dr. Bibin. |
+| 2026-12-03 | Vestibular Migraine — The Migraine Behind Dizziness (written fully in Malayalam) | Supplied by Dr. Bibin as a prepared Word document (`vestibular_migraine.docx`), not drafted via the usual weekly chat process | `cloudflare-deploy/blog/vestibular-migraine/index.html` | **Live** at drbibinent.com/blog/vestibular-migraine/. Content integrated verbatim into the Journal template (header/byline/TOC/takeaways/related), with a new `Vertigo and Balance` category page created (`cloudflare-deploy/blog/category/vertigo-balance/`) listing this article alongside the existing Manorama PPPD external link. References added: Lempert et al. (Bárány Society/IHS vestibular migraine diagnostic criteria) and ICHD-3 §A1.6.6 — both verified real sources, not present in the original doc, added to meet the Journal's citation standard. |
 
 ### Suggested topics not yet covered (from the SEO audit's content-gap list)
 
@@ -101,5 +102,4 @@ requirement, since topics are chosen weekly in chat:
 - Is my child's snoring a problem? (mouth breathing, adenoids)
 - Hoarseness that doesn't go away
 - BPPV / the Epley manoeuvre, in more depth
-- Vestibular migraine explained
-- PPPD (persistent postural-perceptual dizziness)
+- PPPD (persistent postural-perceptual dizziness) — a full in-house article, beyond the existing Manorama external link
