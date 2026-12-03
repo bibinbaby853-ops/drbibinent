@@ -1,0 +1,291 @@
+<title>Stop Using Cotton Buds</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F7F9FC; --surface:#FFFFFF; --line:#E2E8F0;
+    --ink:#0F172A; --ink-soft:#475569; --ink-faint:#64748B;
+    --accent:#2563EB; --accent-deep:#1D4ED8; --accent-soft:#EFF6FF;
+    --warn-bg:#FFFBEB; --warn-line:#FCD34D; --warn-ink:#92400E;
+    --chip-bg:#F1F5F9;
+    --font-head:'Sora',system-ui,sans-serif; --font-body:'Figtree',system-ui,sans-serif; --font-ml:'Noto Sans Malayalam','Figtree',sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0B1220; --surface:#121B2E; --line:#223049;
+      --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+      --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+      --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+      --chip-bg:#17233A;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1220; --surface:#121B2E; --line:#223049;
+    --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+    --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+    --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+    --chip-bg:#17233A;
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.7;font-size:16px;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:var(--font-head);color:var(--ink);line-height:1.25;text-wrap:balance;margin:0}
+  .wrap{max-width:680px;margin:0 auto;min-width:0}
+  .topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+  .topbar-row{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+  .brand{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:700;font-size:.92rem;color:var(--ink-soft);min-width:0}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .share-row{display:flex;gap:8px;flex:none}
+  .btn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 14px;font-family:var(--font-body);font-weight:600;font-size:.85rem;border:1px solid transparent;cursor:pointer;text-decoration:none;white-space:nowrap}
+  .btn-wa{background:#25D366;color:#06210F}
+  .btn-wa:hover{background:#1FBE5C}
+  .btn-ghost{background:var(--chip-bg);color:var(--ink-soft);border-color:var(--line)}
+  .btn-ghost:hover{color:var(--ink)}
+  .btn svg{width:15px;height:15px;flex:none}
+  .copied{color:var(--accent-deep)}
+  header.art{padding-top:34px;padding-bottom:8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-head);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);background:var(--accent-soft);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+  h1{font-size:clamp(1.7rem,5.5vw,2.5rem);font-weight:800;letter-spacing:-0.01em}
+  .dek{color:var(--ink-soft);font-size:1.08rem;margin-top:12px;max-width:62ch}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;color:var(--ink-faint);font-size:.88rem}
+  .byline b{color:var(--ink-soft);font-weight:600}
+  .byline .sep{opacity:.5}
+  main{padding-top:8px;padding-bottom:50px}
+  section{margin-top:38px}
+  h2{font-size:1.35rem;font-weight:700;margin-bottom:14px}
+  h3{font-size:1.08rem;font-weight:700;color:var(--accent-deep);margin:20px 0 8px}
+  p{margin:0 0 14px;color:var(--ink-soft);max-width:65ch}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 14px;padding-left:1.2em;color:var(--ink-soft);max-width:65ch}
+  li{margin-bottom:6px}
+  strong{color:var(--ink)}
+  .lede{font-size:1.08rem}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .cause{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:18px}
+  .cause:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:16px;padding:20px 22px;color:var(--warn-ink)}
+  .warn h2{color:var(--warn-ink);display:flex;align-items:center;gap:8px}
+  .warn p,.warn li{color:var(--warn-ink)}
+  .warn svg{width:20px;height:20px;flex:none}
+  .ml{font-family:var(--font-ml);background:var(--accent-soft);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .ml p{color:var(--ink-soft)}
+  .ml-note{font-family:var(--font-body);font-size:.78rem;color:var(--ink-faint);margin-top:10px;font-style:italic}
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq details:last-child{border-bottom:none}
+  .faq summary{font-family:var(--font-head);font-weight:600;font-size:.98rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev{transition:transform .18s;flex:none;color:var(--ink-faint)}
+  .faq details[open] summary .chev{transform:rotate(180deg)}
+  .faq .ans{margin-top:10px;color:var(--ink-soft)}
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:800;flex:none}
+  .author-name{font-family:var(--font-head);font-weight:700;color:var(--ink)}
+  .author-cred{color:var(--ink-faint);font-size:.88rem;margin-top:2px}
+  .author-note{color:var(--ink-soft);font-size:.92rem;margin-top:10px}
+  .refs ol{padding-left:1.3em;color:var(--ink-soft)}
+  .refs li{margin-bottom:8px;font-size:.92rem}
+  .related{display:flex;flex-direction:column;gap:10px}
+  .rel-link{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;color:var(--ink)}
+  .rel-link:hover{border-color:var(--accent)}
+  .rel-link .t{font-weight:600;font-size:.95rem}
+  .rel-link .s{color:var(--ink-faint);font-size:.82rem}
+  .rel-link svg{flex:none;color:var(--ink-faint);width:16px;height:16px}
+  footer.art{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--ink-faint);font-size:.82rem}
+  footer.art p{color:var(--ink-faint);max-width:none}
+  @media (max-width:480px){ .brand span{display:none} .btn{padding:8px 11px;font-size:.8rem} }
+</style>
+
+<div class="topbar">
+  <div class="topbar-row">
+    <div class="brand"><span class="dot"></span><span>Dr. Bibin Baby &middot; ENT, Pala</span></div>
+    <div class="share-row">
+      <a class="btn btn-wa" id="waShare" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.5-3-.3-.4.3-.4.8-1.4.1-.2 0-.4 0-.5C11 9.6 10.5 8.3 10.3 7.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1 1.5-1 2.6.2 1.7 1.2 3.4 2.8 5 2.2 2.2 3.8 2.9 6 3.6.6.2 1.1.2 1.5.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+        Share
+      </a>
+      <button class="btn btn-ghost" id="copyBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        <span id="copyLabel">Copy link</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="art">
+    <span class="eyebrow">Patient Guide &middot; Ear Care</span>
+    <h1>Stop Using Cotton Buds &mdash; Here's What Earwax Is Actually For</h1>
+    <p class="dek">It's one of the most common habits in any bathroom cabinet, and one of the most common reasons people end up in an ENT clinic. Here's why doctors keep saying the same thing about it.</p>
+    <div class="byline">
+      <b>Dr. Bibin Baby</b> &middot; Consultant ENT Surgeon
+      <span class="sep">&middot;</span> 5 min read
+      <span class="sep">&middot;</span> Updated 3 Dec 2026
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p class="lede">Almost every patient who walks in with a blocked, itchy or ringing ear has, at some point, reached for a cotton bud. It feels like basic hygiene &mdash; wax looks like dirt, so cleaning it out seems obvious. But earwax isn't dirt, and the habit of digging it out is one of the most common things that actually lands people in a doctor's chair.</p>
+    </section>
+
+    <section>
+      <h2>Why your ear makes wax in the first place</h2>
+      <p>Earwax (cerumen) is produced by glands in the outer part of the ear canal. It traps dust, dead skin and bacteria before they reach the eardrum, and keeps the canal's thin skin from drying out and cracking. The canal is also self-cleaning: jaw movement from talking and chewing slowly carries old wax outward, where it dries and flakes away on its own, usually without anyone noticing.</p>
+      <p>A completely wax-free ear canal isn't the healthy default &mdash; it's often a sign of cleaning too aggressively.</p>
+    </section>
+
+    <section>
+      <h2>What a cotton bud actually does</h2>
+      <div class="card">
+        <div class="cause">
+          <h3>It pushes wax the wrong way</h3>
+          <p>A cotton bud is roughly the width of the ear canal. Instead of pulling wax out, it typically pushes a portion of it further in &mdash; compacting it against the eardrum, where the body's natural outward migration can no longer clear it.</p>
+        </div>
+        <div class="cause">
+          <h3>It can injure the canal</h3>
+          <p>The skin lining the ear canal is thin and easily scratched, which can lead to pain, bleeding or infection. In rarer cases the tip itself can break off inside the canal.</p>
+        </div>
+      </div>
+      <p>Health authorities are consistent on this: nothing should go into the ear canal to clean it &mdash; not cotton buds, not fingers, not hairpins. The same caution applies to ear candling, which clinical guidelines specifically advise against; it doesn't remove wax effectively and carries a real risk of burns.</p>
+    </section>
+
+    <section>
+      <h2>So when is it actually a problem?</h2>
+      <p>Most of the time, nothing needs to be done at all. Treating earwax isn't recommended just because it's visible &mdash; it's recommended when it's actually causing symptoms, or blocking a doctor's view of the eardrum for some unrelated reason.</p>
+      <ul>
+        <li>A gradual sense that hearing has become muffled, especially over days rather than suddenly</li>
+        <li>A feeling of fullness or blockage in one or both ears</li>
+        <li>Mild tinnitus (ringing) that improves once the ear is cleared</li>
+        <li>Earache or discomfort without discharge</li>
+        <li>Regular hearing aid use &mdash; wax can be pushed in by the aid itself and should be checked at every review</li>
+      </ul>
+    </section>
+
+    <div class="warn">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>See a doctor sooner, not later, if</h2>
+      <p>There's ear discharge, bleeding, significant pain, sudden hearing loss, or dizziness alongside the blocked feeling. These aren't typical of simple wax build-up and need an examination rather than home treatment.</p>
+    </div>
+
+    <section>
+      <h2>What actually works</h2>
+      <ul>
+        <li><strong>Leave it alone</strong> if there are no symptoms &mdash; this is the right answer most of the time.</li>
+        <li><strong>Softening drops</strong> from a pharmacy (oil or saline-based) can help mild build-up clear on its own over about a week. Don't use drops if there's a perforated eardrum or a history of ear discharge, without checking first.</li>
+        <li><strong>Professional removal</strong> &mdash; irrigation or microsuction in clinic &mdash; when drops haven't worked or the build-up is more significant. Microsuction, done under direct vision, is generally the most comfortable and controlled option.</li>
+      </ul>
+    </section>
+
+    <div class="ml">
+      <h2 style="font-family:var(--font-head)">ചെവിയിലെ മെഴുക് &mdash; ചുരുക്കത്തിൽ</h2>
+      <p>ചെവിയിലെ മെഴുക് (വാക്സ്) അഴുക്കല്ല &mdash; അത് ചെവിയെ പൊടിയിൽ നിന്നും അണുക്കളിൽ നിന്നും സംരക്ഷിക്കുന്ന സ്വാഭാവിക സ്രവമാണ്. കോട്ടൺ ബഡ്സ് ഉപയോഗിക്കുന്നത് മെഴുക് കൂടുതൽ അകത്തേക്ക് തള്ളിവിടുകയും ചെവി തുളയ്ക്ക് കേടുവരുത്തുകയും ചെയ്യും. കേൾവി കുറയുക, ചെവിയിൽ അടപ്പ് തോന്നുക എന്നിവ ഉണ്ടെങ്കിൽ ഡോക്ടറെ കാണുക; സ്രവം, രക്തസ്രാവം, കടുത്ത വേദന എന്നിവയുണ്ടെങ്കിൽ ഉടൻ പരിശോധന വേണം.</p>
+      <p class="ml-note">Malayalam summary drafted for convenience &mdash; please review this paragraph for accuracy before sharing widely.</p>
+    </div>
+
+    <section class="faq">
+      <h2>Frequently asked questions</h2>
+      <details open>
+        <summary>Is earwax a sign of poor hygiene?<span class="chev">&#9660;</span></summary>
+        <p class="ans">No. Earwax is a normal protective secretion. A completely wax-free ear canal isn't the healthy default &mdash; it's usually a sign of over-cleaning.</p>
+      </details>
+      <details>
+        <summary>Are ear candles safe?<span class="chev">&#9660;</span></summary>
+        <p class="ans">No. Clinical guidelines specifically recommend against ear candling &mdash; it doesn't remove wax effectively and carries a real risk of burns.</p>
+      </details>
+      <details>
+        <summary>Can I use ear drops at home to clear wax myself?<span class="chev">&#9660;</span></summary>
+        <p class="ans">For mild build-up, pharmacy softening drops can help. Don't use them if you have a perforated eardrum or a history of ear discharge, without checking with a doctor first.</p>
+      </details>
+      <details>
+        <summary>How often should earwax be professionally removed?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Only when it's actually causing a problem. There's no fixed schedule for everyone &mdash; some people never need it; regular hearing aid users often need periodic checks.</p>
+      </details>
+      <details>
+        <summary>Do hearing aid users need extra ear care?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Yes. Hearing aids can push wax further in, so a look inside the ear at every hearing aid review helps catch build-up early.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Continue reading</h2>
+      <div class="related">
+        <a class="rel-link" href="https://drbibinent.com/ear-surgery-eardrum/" target="_blank" rel="noopener">
+          <span><span class="t">Ear Surgery &amp; Hearing</span><br><span class="s">Tympanoplasty for a perforated eardrum and ear discharge</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+        <a class="rel-link" href="https://drbibinent.com/vertigo-balance/" target="_blank" rel="noopener">
+          <span><span class="t">Vertigo &amp; Balance Care</span><br><span class="s">BPPV, Meniere's disease, vestibular migraine, PPPD</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+        <a class="rel-link" href="https://wa.me/919645564883?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20an%20ENT%20consultation%20for%20ear%20wax." target="_blank" rel="noopener">
+          <span><span class="t">Book a consultation</span><br><span class="s">Pala or Sunrise Hospital, Erattupetta &middot; via WhatsApp</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="card author">
+        <div class="avatar">BB</div>
+        <div>
+          <div class="author-name">Dr. Bibin Baby</div>
+          <div class="author-cred">MBBS &middot; MS (ENT) &middot; DNB (ENT) &middot; Reg. No. 66908, Kerala State Medical Council</div>
+          <p class="author-note">Written and medically reviewed by Dr. Bibin Baby, Consultant ENT Surgeon practising in Pala and at Sunrise Hospital, Erattupetta, Kottayam. This page is general health information, not a substitute for a personal medical consultation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="refs">
+      <h2>References</h2>
+      <ol>
+        <li>NHS. <em>Earwax build-up.</em> <a href="https://www.nhs.uk/conditions/earwax-build-up/" target="_blank" rel="noopener">nhs.uk/conditions/earwax-build-up</a></li>
+        <li>Schwartz SR, et al. <em>Clinical Practice Guideline (Update): Earwax (Cerumen Impaction).</em> Otolaryngology&ndash;Head and Neck Surgery, 2017 (American Academy of Otolaryngology&ndash;Head and Neck Surgery Foundation). <a href="https://pubmed.ncbi.nlm.nih.gov/28045591/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov/28045591</a></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="art">
+    <p>&copy; 2026 Dr. Bibin Baby &mdash; ENT Consultation, Pala &amp; Erattupetta. This article is general health information and does not replace an in-person medical consultation.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  function pageUrl(){ return location.href; }
+  function pageTitle(){ return document.title || "Stop Using Cotton Buds"; }
+  var wa = document.getElementById('waShare');
+  wa.addEventListener('click', function(e){
+    e.preventDefault();
+    var text = pageTitle() + " — a quick read from Dr. Bibin Baby, ENT.\n" + pageUrl();
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+  var copyBtn = document.getElementById('copyBtn');
+  var copyLabel = document.getElementById('copyLabel');
+  copyBtn.addEventListener('click', function(){
+    var url = pageUrl();
+    function done(ok){
+      copyLabel.textContent = ok ? 'Copied!' : 'Copy failed';
+      copyBtn.classList.toggle('copied', ok);
+      setTimeout(function(){ copyLabel.textContent = 'Copy link'; copyBtn.classList.remove('copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){done(true)}).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(true);
+      }catch(err){ done(false); }
+    }
+  });
+})();
+</script>

@@ -31,9 +31,10 @@ Keep this table updated each week so topics aren't repeated and the content-gap
 list from the Nov 2026 SEO audit (`../seo-reports/2026-11-website-seo-audit.md`)
 gets worked through over time.
 
-| Date | Topic | File | Live page it supports |
-|---|---|---|---|
-| 2026-12-03 | Why Do I Feel Dizzy? Common Causes of Vertigo | `2026-12-03-why-do-i-feel-dizzy.html` | `/vertigo-balance/` |
+| Date | Topic | Shareable file | Live-deploy file | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Why Do I Feel Dizzy? Common Causes of Vertigo | `blog/2026-12-03-why-do-i-feel-dizzy.html` | *(not deployed)* | **Do not deploy as-is** — this duplicates content already on the live `/vertigo-balance/` page in depth. WhatsApp-shared only. |
+| 2026-12-03 | Stop Using Cotton Buds — Ear Wax: Myths, When to Leave It, When to Remove It | `blog/2026-12-03-earwax-cotton-buds.html` | `cloudflare-deploy/blog/earwax-cotton-buds/index.html` | First post wired into `cloudflare-deploy/blog/index.html`. Ready to deploy per `cloudflare-deploy/README.md`. |
 
 ### Suggested topics not yet covered (from the SEO audit's content-gap list)
 
@@ -44,7 +45,6 @@ requirement, since topics are chosen weekly in chat:
 - Tinnitus (ringing in the ears)
 - Sinusitis vs. a common cold — telling them apart
 - Nasal allergy / allergic rhinitis
-- Ear wax: when it's fine to leave it, when to get it removed
 - Ear infections in children
 - Is my child's snoring a problem? (mouth breathing, adenoids)
 - Hoarseness that doesn't go away
