@@ -26,6 +26,22 @@ live-deploy post off `winter-ent-care/index.html` or `earwax-cotton-buds/index.h
 (whichever is closer in language) to keep this consistent, not off an older
 pre-redesign post.
 
+**NMC compliance note:** per the National Medical Commission's *Guidelines on
+Ethical Advertising and Public Communication* (06 Oct 2026, No.
+R-13014/01/2024-Ethics), genuine health information is exempt from the
+"advertisement" definition only if it carries no promotional intent
+(Explanation I) — and §8.3.ii warns that "the form, medium or frequency of
+communication shall not convert otherwise factual information into
+solicitation." For that reason these post pages carry **no appointment-booking
+CTA anywhere** — not in the body (removed earlier) and not in the footer
+(removed 3 Dec 2026: the WhatsApp/"Call for appointment"/Directions row). They
+keep only what the Guidelines require or allow as non-promotional: the
+doctor's name/qualifications/KSMC registration number (Explanation III/IV),
+social "Follow" links, and Privacy/Terms/Disclaimer. Appointment CTAs stay
+appropriate on the homepage itself (an institution may list factual contact
+details per §8.3.i) — this restriction is specific to the health-information
+article pages.
+
 ## Review checklist (every post, before it's shared)
 
 - [ ] Medical claims checked against a cited, authoritative source (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA, etc.) — never invented
