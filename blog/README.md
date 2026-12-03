@@ -50,6 +50,14 @@ point, not a separate "in the media" callout) — it's the last card on
 article · Manorama Online" so it isn't mistaken for one of Dr. Bibin's own
 written posts. It is not referenced anywhere on the homepage.
 
+**No personal photo or consultation locations on share/footer (3 Dec 2026):**
+per Dr. Bibin's direction, the share-preview image (`og:image`/`twitter:image`,
+previously his photo, `dr-bibin-og.jpg`) is removed from all three post pages
+— link previews now show title/description only, no image. The footer's
+clinic-location line ("Pala, Kottayam · Sunrise Hospital, Erattupetta") is
+also removed, leaving just the qualifications — these pages are health
+education only, not a pointer to where to consult him.
+
 ## Review checklist (every post, before it's shared)
 
 - [ ] Medical claims checked against a cited, authoritative source (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA, etc.) — never invented
