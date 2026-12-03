@@ -42,6 +42,14 @@ appropriate on the homepage itself (an institution may list factual contact
 details per §8.3.i) — this restriction is specific to the health-information
 article pages.
 
+**Manorama Online press mention:** Dr. Bibin was a quoted source in a
+Manorama Online article on PPPD. Per Dr. Bibin's direction, this belongs
+*inside* the Health Articles list itself (trust and health education are the
+point, not a separate "in the media" callout) — it's the last card on
+`/blog/` (`cat-vertigo`, new violet chip colour), clearly labelled "External
+article · Manorama Online" so it isn't mistaken for one of Dr. Bibin's own
+written posts. It is not referenced anywhere on the homepage.
+
 ## Review checklist (every post, before it's shared)
 
 - [ ] Medical claims checked against a cited, authoritative source (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA, etc.) — never invented
