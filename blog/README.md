@@ -95,17 +95,14 @@ reframed to lead with conditions rather than surgery:
   institution's own factual listing (permitted) and the Journal as pure
   health education (where a CTA would risk converting it into
   solicitation, per §8.3.ii).
-- ⚠️ **Open item, not yet fixed:** the main site's `og:image`/`twitter:image`
-  (homepage and all 8 procedure pages) still points to Dr. Bibin's personal
-  photo (`images/dr-bibin-og.jpg`), so sharing any of those links still
-  surfaces his photo in the preview card — the same pattern that was
-  deliberately removed from the Journal's share cards on 3 Dec 2026. The
-  guideline's photo restriction is conditional on the use being
-  self-advertisement/solicitation rather than plain identification, so this
-  isn't a clear-cut violation, but it's inconsistent with the privacy
-  preference already applied to the Journal. Flagged for Dr. Bibin's
-  decision rather than changed unilaterally, since fixing it means
-  generating new branded share-card images for 9 pages.
+- ✅ **Fixed (3 Dec 2026):** the main site's `og:image`/`twitter:image`
+  (homepage and all 8 procedure pages) previously pointed to Dr. Bibin's
+  personal photo (`images/dr-bibin-og.jpg`). Flagged by this audit, then
+  fixed on Dr. Bibin's confirmation ("Yes, remove it"): all 9 pages now use
+  new branded navy/gold share cards (`images/og/<slug>.jpg`, no photo),
+  matching the Journal's existing convention, at the correct 1200×630
+  `summary_large_image` size (previously 520×650 `summary`). Deployed and
+  verified live.
 - Not addressed by this audit (no occurrence found, so nothing to fix):
   AI-generated promotional content, paid platform rankings, patient
   referral commissions — none of these apply to a static, self-hosted site
