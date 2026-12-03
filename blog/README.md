@@ -15,6 +15,17 @@ mode, share/copy buttons, JSON-LD shape) extracted from the first post. Copy it
 to `<YYYY-MM-DD>-<slug>.html` and fill in the marked sections — don't rebuild
 the CSS/JS from scratch each week.
 
+**Live-deploy design (`cloudflare-deploy/blog/`):** the Health Articles section
+has its own editorial identity, distinct from the rest of drbibinent.com's
+clinical/service pages — a warm paper masthead (`--paper`), serif headlines
+(`Lora` for English, `Noto Serif Malayalam` for Malayalam titles), a teal
+accent (`--teal`) in place of the site-wide gold, and a colour-coded category
+chip per topic (`.cat-ear` teal, `.cat-winter` amber — add a new `.cat-*`
+colour for each new topic area rather than reusing one). Base each new
+live-deploy post off `winter-ent-care/index.html` or `earwax-cotton-buds/index.html`
+(whichever is closer in language) to keep this consistent, not off an older
+pre-redesign post.
+
 ## Review checklist (every post, before it's shared)
 
 - [ ] Medical claims checked against a cited, authoritative source (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA, etc.) — never invented
