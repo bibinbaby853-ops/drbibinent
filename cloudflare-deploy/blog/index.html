@@ -23,12 +23,14 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Lora:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Blog", "name": "Dr. Bibin Baby — ENT Health Blog", "url": "https://drbibinent.com/blog/", "description": "Plain-language guides to common ENT, hearing and vertigo problems.", "author": {"@type": "Physician", "@id": "https://drbibinent.com/#physician", "name": "Dr. Bibin Baby"}, "publisher": {"@type": "Physician", "@id": "https://drbibinent.com/#physician", "name": "Dr. Bibin Baby"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://drbibinent.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://drbibinent.com/blog/"}]}</script>
 <style>
 :root{--navy:#0E2560;--royal:#1B3FA0;--royal-ink:#123080;--tint:#EDF2FE;--line:#E2E8F3;
---gold:#B7912E;--gold-deep:#8F6E1B;--gold-soft:#F7F0DD;--ink:#101B33;--slate:#55647E;--faint:#8493AC;--mist:#F3F6FB}
+--gold:#B7912E;--gold-deep:#8F6E1B;--gold-soft:#F7F0DD;--ink:#101B33;--slate:#55647E;--faint:#8493AC;--mist:#F3F6FB;
+--paper:#FBF7EF;--paper-line:#E6DCC8;--ed-ink:#211C14;--ed-soft:#6B6052;--ed-faint:#98897345;
+--teal:#0F6E63;--teal-deep:#0A4F47;--teal-soft:#E3F1EE;--amber-deep:#92400E;--amber-soft:#FEF3C7}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:"Figtree","Noto Sans Malayalam",system-ui,sans-serif;color:var(--ink);line-height:1.65;background:#fff;-webkit-font-smoothing:antialiased}
@@ -41,27 +43,31 @@ a{color:var(--royal-ink)}
 .top b{font-family:"Sora",sans-serif;font-size:.95rem;color:var(--navy);text-decoration:none}
 .top .sp{flex:1}
 .top a.home{font-size:.85rem;font-weight:600;color:var(--slate);text-decoration:none}
-.hero{background:linear-gradient(150deg,var(--navy),var(--royal));color:#fff;padding:40px 0 34px}
-.hero .eyebrow{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#E9D9A5;font-weight:700}
-.hero h1{font-size:clamp(1.5rem,5vw,2.1rem);margin-top:10px;font-weight:700}
-.hero .ml{color:#C9D6F5;font-size:1rem;margin-top:8px;font-weight:600}
-.hero p{color:#C9D6F5;margin-top:12px;font-size:.97rem;max-width:60ch}
-.crumb{font-size:.78rem;color:#9DB4F7;margin-bottom:12px}
-.crumb a{color:#9DB4F7;text-decoration:none}
+/* ---- Health Articles masthead: a distinct editorial identity for /blog/ ---- */
+.masthead{background:var(--paper);border-bottom:3px solid var(--ed-ink);padding:46px 0 36px}
+.crumb{font-size:.78rem;color:var(--ed-soft);margin-bottom:20px;font-family:"Figtree",sans-serif}
+.crumb a{color:var(--ed-soft);text-decoration:none}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans Malayalam",sans-serif;font-size:.82rem;font-weight:600;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:6px 15px;margin-bottom:18px}
+.masthead h1{font-family:"Lora",serif;font-size:clamp(2.1rem,6.5vw,3.25rem);font-weight:600;color:var(--ed-ink);letter-spacing:-.01em;line-height:1.08}
+.masthead p{color:var(--ed-soft);margin-top:16px;font-size:1.05rem;max-width:56ch;font-family:"Figtree",sans-serif}
+.masthead p a{color:var(--teal-deep);font-weight:600}
 main{padding:8px 0 40px}
 section{padding:26px 0;border-bottom:1px solid var(--line)}
 section:last-of-type{border-bottom:none}
 h2{font-size:1.25rem;color:var(--navy);margin-bottom:10px}
-h2:before{content:"";display:block;width:38px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:12px}
+h2:before{content:"";display:block;width:38px;height:3px;background:var(--teal);border-radius:2px;margin-bottom:12px}
 p{margin-bottom:12px;color:#26344d}
-/* post list */
-.posts{display:flex;flex-direction:column;gap:14px;margin-top:18px}
-.post-card{display:block;border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff;box-shadow:0 1px 2px rgba(16,27,51,.04),0 8px 24px -14px rgba(16,27,51,.14);text-decoration:none;color:var(--ink)}
-.post-card:hover{border-color:var(--royal)}
-.post-cat{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);background:var(--gold-soft);border-radius:999px;padding:3px 10px;margin-bottom:8px}
-.post-card h3{font-size:1.08rem;color:var(--navy);margin-bottom:6px}
-.post-card p{font-size:.92rem;color:var(--slate);margin-bottom:0}
-.post-meta{font-size:.78rem;color:var(--faint);margin-top:10px}
+/* post list — editorial index, not boxed cards */
+.posts{margin-top:10px}
+.post-card{display:block;padding:26px 0;border-bottom:1px solid var(--paper-line);text-decoration:none;color:inherit}
+.post-card:first-child{padding-top:30px}
+.post-cat{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 11px;margin-bottom:10px}
+.cat-ear{color:var(--teal-deep);background:var(--teal-soft)}
+.cat-winter{color:var(--amber-deep);background:var(--amber-soft)}
+.post-card h3{font-family:"Lora",serif;font-size:1.4rem;font-weight:600;color:var(--ed-ink);margin-bottom:8px;line-height:1.3}
+.post-card:hover h3{color:var(--teal-deep)}
+.post-card p{font-size:.96rem;color:var(--ed-soft);margin-bottom:0}
+.post-meta{font-size:.78rem;color:#9C8F7D;margin-top:12px}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:28px 22px;text-align:center;color:var(--faint);font-size:.92rem}
 /* footer */
 footer{background:var(--navy);color:#C9D6F5;padding:30px 0;font-size:.88rem}
@@ -82,12 +88,11 @@ footer a{color:#E9D9A5}
   <a class="home" href="/">← All services</a>
 </div></header>
 
-<div class="hero"><div class="wrap">
-  <div class="crumb"><a href="/">Home</a> › Blog</div>
-  <div class="eyebrow">ENT Health Blog</div>
-  <h1>Guides to Common Ear, Nose &amp; Throat Problems</h1>
-  <div class="ml" lang="ml">ഇഎൻടി ആരോഗ്യ വിവരങ്ങൾ</div>
-  <p>Short, plain-language explanations of the problems we see most often in clinic — written by Dr. Bibin Baby and updated regularly. For more detail on a specific condition or procedure, see our <a href="/#conditions" style="color:#E9D9A5">full list of services</a>.</p>
+<div class="masthead"><div class="wrap">
+  <div class="crumb"><a href="/">Home</a> › Health Articles</div>
+  <div class="kicker" lang="ml">ആരോഗ്യ ലേഖനങ്ങൾ</div>
+  <h1>Health Articles</h1>
+  <p>Plain-language guides to the ear, nose, throat and vertigo problems we see most often in clinic — written by Dr. Bibin Baby and updated weekly. For a specific condition or procedure, see our <a href="/#conditions">full list of services</a>.</p>
 </div></div>
 
 <main class="wrap">
@@ -96,10 +101,12 @@ footer a{color:#E9D9A5}
 <div class="posts">
 
 <!-- ================================================================
-     NEW POST CARDS GO HERE, newest first. Copy this block per post:
+     NEW POST CARDS GO HERE, newest first. Copy this block per post —
+     give each topic its own .cat-* chip colour (add a new one if the
+     topic doesn't fit an existing category):
 
 <a class="post-card" href="/blog/SLUG/">
-  <span class="post-cat">CATEGORY</span>
+  <span class="post-cat cat-CATEGORY">CATEGORY LABEL</span>
   <h3>POST TITLE</h3>
   <p>One-sentence summary matching the post's meta description.</p>
   <div class="post-meta">Updated DD Mon YYYY</div>
@@ -108,14 +115,14 @@ footer a{color:#E9D9A5}
      ================================================================ -->
 
 <a class="post-card" href="/blog/winter-ent-care/">
-  <span class="post-cat">ശൈത്യകാലം &middot; Winter Care</span>
+  <span class="post-cat cat-winter">ശൈത്യകാലം &middot; Winter Care</span>
   <h3>തണുപ്പുകാലത്ത് ചെവി, മൂക്ക്, തൊണ്ട് ആരോഗ്യം ശ്രദ്ധിക്കാം</h3>
   <p>ജലദോഷം, സൈനസൈറ്റിസ്, ചെവി അണുബാധ എന്നിവ ശൈത്യകാലത്ത് കൂടുതലാകുന്നത് എന്തുകൊണ്ട്, എന്തൊക്കെ ശ്രദ്ധിക്കണം.</p>
   <div class="post-meta">Updated 3 Dec 2026</div>
 </a>
 
 <a class="post-card" href="/blog/earwax-cotton-buds/">
-  <span class="post-cat">Ear Care</span>
+  <span class="post-cat cat-ear">Ear Care</span>
   <h3>Stop Using Cotton Buds — Here's What Earwax Is Actually For</h3>
   <p>Why cotton buds make earwax worse, when it's fine to leave alone, and when to get it professionally removed.</p>
   <div class="post-meta">Updated 3 Dec 2026</div>
