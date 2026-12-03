@@ -58,6 +58,14 @@ clinic-location line ("Pala, Kottayam · Sunrise Hospital, Erattupetta") is
 also removed, leaving just the qualifications — these pages are health
 education only, not a pointer to where to consult him.
 
+**No "Related information" cross-links (3 Dec 2026):** both post pages had a
+"Related information" section linking to paid service pages (e.g.
+`/ear-surgery-eardrum/`, `/vertigo-balance/`, `/sinus-surgery-fess/`,
+`/pediatric-ent/`). Per Dr. Bibin's direction, this is removed entirely —
+these articles stand alone as health education, not a funnel into service
+pages. The `References` citation section on `winter-ent-care` (NHS sources
+for the medical claims) is kept; that's sourcing, not cross-promotion.
+
 ## Review checklist (every post, before it's shared)
 
 - [ ] Medical claims checked against a cited, authoritative source (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA, etc.) — never invented
