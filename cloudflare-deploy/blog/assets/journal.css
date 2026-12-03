@@ -1,19 +1,19 @@
 /* ===================================================================
    ENT Health Journal — shared design system for /blog/
-   Deep navy, muted teal, warm ivory, charcoal. Editorial, not clinical.
+   Deep burgundy, muted sage, warm ivory, charcoal. Editorial, not clinical.
    Loaded by every /blog/ page (homepage, category pages, articles,
    author page). Keep this the single source of truth for the look —
    do not re-embed these rules into individual pages.
    =================================================================== */
 
 :root{
-  --navy:#0E2560; --royal:#1B3FA0; --royal-ink:#123080;
-  --ink:#1B1F2A; --slate:#55647E; --faint:#8493AC; --line:#E4E1D8;
-  --paper:#FBF7EF; --paper-deep:#F3EDDF; --paper-line:#E6DCC8;
-  --charcoal:#211C14; --charcoal-soft:#6B6052;
-  --teal:#0F6E63; --teal-deep:#0A4F47; --teal-soft:#E3F1EE;
-  --amber-deep:#92400E; --amber-soft:#FEF3C7;
-  --violet-deep:#6D28D9; --violet-soft:#EDE9FE;
+  --navy:#6B1E33; --royal:#8C2F4A; --royal-ink:#7A2840;
+  --ink:#241A1D; --slate:#6E5A5D; --faint:#9C8689; --line:#E8DCD8;
+  --paper:#FBF4EA; --paper-deep:#F3E8DC; --paper-line:#E9DACE;
+  --charcoal:#2A1318; --charcoal-soft:#6E5048;
+  --teal:#7C9473; --teal-deep:#4F6346; --teal-soft:#E8EDE2;
+  --amber-deep:#8A5A1F; --amber-soft:#F4E8D2;
+  --violet-deep:#7A3B5E; --violet-soft:#F3E3EC;
   --gold:#B7912E;
   --serif:"Lora",serif; --serif-ml:"Noto Serif Malayalam",serif;
   --sans:"Figtree",system-ui,sans-serif; --sans-ml:"Noto Sans Malayalam",sans-serif;
@@ -69,10 +69,10 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 
 /* ---- featured / hero article (homepage) ---- */
 .j-featured{display:grid;grid-template-columns:1fr;gap:18px;background:var(--navy);color:#fff;border-radius:20px;padding:36px;position:relative;overflow:hidden}
-.j-featured:before{content:"";position:absolute;inset:0;background:radial-gradient(640px 320px at 85% -10%,rgba(15,110,99,.45),transparent 60%)}
-.j-featured .j-eyebrow{position:relative;display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#CFE8E3;margin-bottom:14px}
+.j-featured:before{content:"";position:absolute;inset:0;background:radial-gradient(640px 320px at 85% -10%,rgba(124,148,115,.35),transparent 60%)}
+.j-featured .j-eyebrow{position:relative;display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#D7E3D0;margin-bottom:14px}
 .j-featured h3{position:relative;font-family:var(--serif);font-size:clamp(1.5rem,4vw,2.1rem);font-weight:600;line-height:1.2;margin-bottom:14px}
-.j-featured p{position:relative;color:#C9D6F5;font-size:1rem;max-width:62ch;margin-bottom:20px}
+.j-featured p{position:relative;color:#E7D3D8;font-size:1rem;max-width:62ch;margin-bottom:20px}
 .j-featured a.j-cta{position:relative;display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;border-bottom:2px solid var(--teal)}
 
 /* ---- post list (editorial, not boxed cards) ---- */
@@ -124,7 +124,7 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 .j-takeaways{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 14px 14px 0;padding:20px 22px;margin:8px 0 36px}
 .j-takeaways h2{font-family:var(--display);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-deep);margin-bottom:10px}
 .j-takeaways ul{margin:0 0 0 20px}
-.j-takeaways li{margin-bottom:6px;color:#0F3D36;font-size:.95rem}
+.j-takeaways li{margin-bottom:6px;color:#33402C;font-size:.95rem}
 
 .j-toc{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:36px;background:#fcfbf8}
 .j-toc summary{font-family:var(--display);font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--navy);cursor:pointer;font-weight:700}
@@ -137,9 +137,9 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 .j-article-body h2{font-family:var(--display);font-size:1.3rem;color:var(--navy);margin-bottom:12px;scroll-margin-top:76px}
 .j-article-body h2:before{content:"";display:block;width:38px;height:3px;background:var(--teal);border-radius:2px;margin-bottom:14px}
 .j-article-body h3{font-size:1.02rem;margin:18px 0 8px;color:var(--royal-ink);font-family:var(--display)}
-.j-article-body p{margin-bottom:14px;color:#26344d}
+.j-article-body p{margin-bottom:14px;color:#3A2C2B}
 .j-article-body ul,.j-article-body ol{margin:0 0 16px 20px}
-.j-article-body li{margin-bottom:7px;color:#26344d}
+.j-article-body li{margin-bottom:7px;color:#3A2C2B}
 .j-article-body .j-lead{font-size:1.08rem;color:var(--ink)}
 .j-article-body .j-card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0;background:#fff;box-shadow:0 1px 2px rgba(16,27,51,.04),0 8px 24px -14px rgba(16,27,51,.14)}
 .j-article-body .j-card h3{margin-top:0}
@@ -177,7 +177,7 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 .j-share-copy.copied{background:var(--teal);color:#fff;border-color:var(--teal)}
 
 /* ---- back to top ---- */
-.j-top-btn{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:none;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(14,37,96,.35);z-index:45}
+.j-top-btn{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:none;display:none;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(107,30,51,.35);z-index:45}
 .j-top-btn.show{display:flex}
 .j-top-btn svg{width:18px;height:18px}
 
@@ -186,7 +186,7 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 .j-review-badge svg{width:14px;height:14px}
 
 /* ---- footer ---- */
-.j-foot{background:var(--navy);color:#C9D6F5;padding:34px 0;font-size:.88rem}
+.j-foot{background:var(--navy);color:#E8D6D1;padding:34px 0;font-size:.88rem}
 .j-foot .j-wrap,.j-foot .j-wrap-narrow{max-width:760px}
 .j-foot b{color:#fff;font-family:var(--display);display:block;margin-bottom:6px}
 .j-foot a{color:#E9D9A5}
