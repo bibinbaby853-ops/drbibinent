@@ -1,0 +1,351 @@
+<title>Why Do I Feel Dizzy?</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* Layout concept: a single-column editorial article (65ch measure), matching
+     the clinic's live brand (Sora headings / Figtree body / Noto Sans Malayalam),
+     with a sticky share bar so the one job — "send this to WhatsApp" — is never
+     more than a tap away, and a distinct amber rail for the emergency callout. */
+  :root{
+    --bg:#F7F9FC; --surface:#FFFFFF; --line:#E2E8F0;
+    --ink:#0F172A; --ink-soft:#475569; --ink-faint:#64748B;
+    --accent:#2563EB; --accent-deep:#1D4ED8; --accent-soft:#EFF6FF;
+    --warn-bg:#FFFBEB; --warn-line:#FCD34D; --warn-ink:#92400E;
+    --chip-bg:#F1F5F9;
+    --font-head:'Sora',system-ui,sans-serif; --font-body:'Figtree',system-ui,sans-serif; --font-ml:'Noto Sans Malayalam','Figtree',sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0B1220; --surface:#121B2E; --line:#223049;
+      --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+      --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+      --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+      --chip-bg:#17233A;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1220; --surface:#121B2E; --line:#223049;
+    --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+    --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+    --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+    --chip-bg:#17233A;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.7;font-size:16px;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:var(--font-head);color:var(--ink);line-height:1.25;text-wrap:balance;margin:0}
+  .wrap{max-width:680px;margin:0 auto;min-width:0}
+
+  /* top bar */
+  .topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+  .topbar-row{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+  .brand{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:700;font-size:.92rem;color:var(--ink-soft);min-width:0}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .share-row{display:flex;gap:8px;flex:none}
+  .btn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 14px;font-family:var(--font-body);font-weight:600;font-size:.85rem;border:1px solid transparent;cursor:pointer;text-decoration:none;white-space:nowrap}
+  .btn-wa{background:#25D366;color:#06210F}
+  .btn-wa:hover{background:#1FBE5C}
+  .btn-ghost{background:var(--chip-bg);color:var(--ink-soft);border-color:var(--line)}
+  .btn-ghost:hover{color:var(--ink)}
+  .btn svg{width:15px;height:15px;flex:none}
+  .copied{color:var(--accent-deep)}
+
+  /* header */
+  header.art{padding-top:34px;padding-bottom:8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-head);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);background:var(--accent-soft);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+  h1{font-size:clamp(1.7rem,5.5vw,2.5rem);font-weight:800;letter-spacing:-0.01em}
+  .dek{color:var(--ink-soft);font-size:1.08rem;margin-top:12px;max-width:62ch}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;color:var(--ink-faint);font-size:.88rem}
+  .byline b{color:var(--ink-soft);font-weight:600}
+  .byline .sep{opacity:.5}
+
+  main{padding-top:8px;padding-bottom:50px}
+  section{margin-top:38px}
+  h2{font-size:1.35rem;font-weight:700;margin-bottom:14px}
+  h3{font-size:1.08rem;font-weight:700;color:var(--accent-deep);margin:20px 0 8px}
+  p{margin:0 0 14px;color:var(--ink-soft);max-width:65ch}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 14px;padding-left:1.2em;color:var(--ink-soft);max-width:65ch}
+  li{margin-bottom:6px}
+  strong{color:var(--ink)}
+
+  .lede{font-size:1.08rem}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+
+  .cause{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:18px}
+  .cause:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .cause-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);background:var(--chip-bg);border-radius:6px;padding:3px 8px;margin-bottom:6px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:16px;padding:20px 22px;color:var(--warn-ink)}
+  .warn h2{color:var(--warn-ink);display:flex;align-items:center;gap:8px}
+  .warn p,.warn li{color:var(--warn-ink)}
+  .warn svg{width:20px;height:20px;flex:none}
+
+  .ml{font-family:var(--font-ml);background:var(--accent-soft);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .ml p{color:var(--ink-soft)}
+  .ml-note{font-family:var(--font-body);font-size:.78rem;color:var(--ink-faint);margin-top:10px;font-style:italic}
+
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq details:last-child{border-bottom:none}
+  .faq summary{font-family:var(--font-head);font-weight:600;font-size:.98rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev{transition:transform .18s;flex:none;color:var(--ink-faint)}
+  .faq details[open] summary .chev{transform:rotate(180deg)}
+  .faq .ans{margin-top:10px;color:var(--ink-soft)}
+
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:800;flex:none}
+  .author-name{font-family:var(--font-head);font-weight:700;color:var(--ink)}
+  .author-cred{color:var(--ink-faint);font-size:.88rem;margin-top:2px}
+  .author-note{color:var(--ink-soft);font-size:.92rem;margin-top:10px}
+
+  .refs ol{padding-left:1.3em;color:var(--ink-soft)}
+  .refs li{margin-bottom:8px;font-size:.92rem}
+
+  .related{display:flex;flex-direction:column;gap:10px}
+  .rel-link{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;color:var(--ink)}
+  .rel-link:hover{border-color:var(--accent)}
+  .rel-link .t{font-weight:600;font-size:.95rem}
+  .rel-link .s{color:var(--ink-faint);font-size:.82rem}
+  .rel-link svg{flex:none;color:var(--ink-faint);width:16px;height:16px}
+
+  footer.art{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--ink-faint);font-size:.82rem}
+  footer.art p{color:var(--ink-faint);max-width:none}
+
+  @media (max-width:480px){
+    .brand span{display:none}
+    .btn{padding:8px 11px;font-size:.8rem}
+  }
+</style>
+
+<div class="topbar">
+  <div class="topbar-row">
+    <div class="brand"><span class="dot"></span><span>Dr. Bibin Baby &middot; ENT, Pala</span></div>
+    <div class="share-row">
+      <a class="btn btn-wa" id="waShare" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.5-3-.3-.4.3-.4.8-1.4.1-.2 0-.4 0-.5C11 9.6 10.5 8.3 10.3 7.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1 1.5-1 2.6.2 1.7 1.2 3.4 2.8 5 2.2 2.2 3.8 2.9 6 3.6.6.2 1.1.2 1.5.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+        Share
+      </a>
+      <button class="btn btn-ghost" id="copyBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        <span id="copyLabel">Copy link</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="art">
+    <span class="eyebrow">Patient Guide &middot; Vertigo &amp; Dizziness</span>
+    <h1>Why Do I Feel Dizzy? Common Causes of Vertigo, Explained</h1>
+    <p class="dek">Most dizziness comes from the inner ear, not the brain &mdash; and the right treatment depends entirely on which of five common conditions is actually behind it.</p>
+    <div class="byline">
+      <b>Dr. Bibin Baby</b> &middot; Consultant ENT Surgeon
+      <span class="sep">&middot;</span> 7 min read
+      <span class="sep">&middot;</span> Updated 3 Dec 2026
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p class="lede">"Dizzy" covers a lot of different feelings, and the word alone doesn't tell a doctor much. <strong>Vertigo</strong> is a specific kind of dizziness &mdash; a false sense that you, or the room around you, is spinning or tilting, strong enough to throw off your balance. It's different from lightheadedness (feeling faint, like you might pass out) and from general unsteadiness (feeling wobbly on your feet without any spinning). Knowing which one you have is the first useful clue toward figuring out why.</p>
+      <p>This article focuses on vertigo and the inner-ear causes of dizziness we see most often in clinic. It's general information, not a diagnosis for your specific case.</p>
+    </section>
+
+    <section>
+      <h2>Five causes we see most often</h2>
+      <div class="card">
+        <div class="cause">
+          <span class="cause-tag">Most common</span>
+          <h3>BPPV &mdash; benign paroxysmal positional vertigo</h3>
+          <p>Tiny calcium crystals inside the inner ear's balance canals come loose and drift into the wrong place. Specific head movements &mdash; rolling over in bed, looking up at a shelf, bending down to pick something up &mdash; trigger brief, intense spinning that usually lasts seconds to under a minute, though it can recur through the day. BPPV is treated with repositioning manoeuvres performed in the clinic (the Epley manoeuvre is the best known), which guide the crystals back to where they belong. Clinical guidelines specifically recommend <em>against</em> routine scans or long-term anti-vertigo tablets for straightforward BPPV &mdash; repositioning works faster and treats the actual cause.</p>
+        </div>
+        <div class="cause">
+          <h3>Vestibular neuritis / labyrinthitis</h3>
+          <p>Inflammation of the inner ear's balance nerve, often following a viral infection. Unlike BPPV's short bursts, this causes continuous, often severe vertigo for several days, sometimes with nausea and vomiting, before gradually settling over one to several weeks. Some patients benefit from vestibular rehabilitation exercises to speed up the recovery of balance.</p>
+        </div>
+        <div class="cause">
+          <h3>Ménière's disease</h3>
+          <p>Episodes of vertigo lasting twenty minutes to several hours, combined with fluctuating hearing loss, tinnitus (ringing) and a feeling of fullness or pressure in the ear. Because it affects hearing as well as balance, it needs a structured work-up and an ongoing management plan rather than a one-time fix.</p>
+        </div>
+        <div class="cause">
+          <h3>Vestibular migraine</h3>
+          <p>A surprisingly common and under-recognised cause: dizziness driven by the same brain mechanisms as migraine, with or without an accompanying headache. Sensitivity to light, sound or busy visual scenes alongside the dizziness is a useful clue.</p>
+        </div>
+        <div class="cause">
+          <h3>Persistent postural-perceptual dizziness (PPPD)</h3>
+          <p>A chronic, non-spinning dizziness or unsteadiness brought on by standing, moving, or busy visual environments (supermarket aisles, scrolling on a phone, traffic). It often develops after an earlier vertigo episode has medically resolved, but the brain's balance system stays "on alert." It responds well to a specific combination of vestibular rehabilitation, and sometimes medication &mdash; but only once it's correctly recognised for what it is.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why a proper assessment matters more than a guess</h2>
+      <p>These five conditions can feel similar from the inside, but they need completely different treatment: repositioning manoeuvres for BPPV won't help vestibular migraine, and long-term vertigo tablets that are sometimes reached for by default can actually slow recovery from BPPV or neuritis. A structured vestibular assessment &mdash; built around your history, the exact triggers, how long episodes last, and simple in-clinic positional testing &mdash; identifies which one you're actually dealing with, so the treatment fits the cause instead of just dulling the symptom.</p>
+    </section>
+
+    <div class="warn">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>When dizziness is an emergency, not an appointment</h2>
+      <p>Most vertigo is inner-ear and not dangerous. But get emergency care immediately (go to the nearest emergency department or call <strong>108</strong>) if dizziness comes with any of: a sudden, severe headache unlike any before; double vision; slurred speech; drooping of the face; weakness or numbness down one side; or inability to stand or walk unaided. These can point to a problem in the brain rather than the inner ear, and need urgent evaluation.</p>
+    </div>
+
+    <section>
+      <h2>What a vertigo assessment at our clinic involves</h2>
+      <ul>
+        <li><strong>A detailed history:</strong> what triggers it, how long each episode lasts, and what comes with it (hearing change, ringing, headache, nausea).</li>
+        <li><strong>Positional testing in clinic</strong> to look for the specific eye movements (nystagmus) that identify BPPV and which canal is affected.</li>
+        <li><strong>A hearing evaluation</strong> when Ménière's disease or neuritis is suspected.</li>
+        <li><strong>Further vestibular testing or imaging only when the history or examination actually points to it</strong> &mdash; not as a routine first step for every dizzy patient.</li>
+      </ul>
+      <p>Read more on our <a href="https://drbibinent.com/vertigo-balance/" target="_blank" rel="noopener">Vertigo &amp; Balance Care</a> page for how BPPV, vestibular migraine, Ménière's disease and PPPD are each treated in detail.</p>
+    </section>
+
+    <div class="ml">
+      <h2 style="font-family:var(--font-head)">തലകറക്കം &mdash; ചുരുക്കത്തിൽ</h2>
+      <p>പല തലകറക്കങ്ങളുടെയും കാരണം ചെവിയിലെ ബാലൻസ് സംവിധാനത്തിലെ പ്രശ്നങ്ങളാണ് &mdash; തലച്ചോറിലെ പ്രശ്നമല്ല. തലയുടെ ചില ചലനങ്ങളിൽ തോന്നുന്ന പെട്ടെന്നുള്ള കറക്കം (BPPV), ചെവിയിലെ നീർവീക്കം, മെനിയേഴ്‌സ് രോഗം, വെസ്റ്റിബുലാർ മൈഗ്രെയ്ൻ എന്നിവ സാധാരണ കാരണങ്ങളാണ്. ഓരോന്നിനും ചികിത്സ വ്യത്യസ്തമായതിനാൽ, കൃത്യമായ പരിശോധനയിലൂടെ കാരണം കണ്ടെത്തേണ്ടത് പ്രധാനമാണ്. കടുത്ത തലവേദന, സംസാരത്തിലെ മാറ്റം, ശരീരത്തിന്റെ ഒരു വശത്തെ ബലക്കുറവ് എന്നിവയ്‌ക്കൊപ്പം തലകറക്കം ഉണ്ടെങ്കിൽ ഉടൻ അടിയന്തര ചികിത്സ തേടുക.</p>
+      <p class="ml-note">Malayalam summary drafted for convenience &mdash; please review this paragraph for accuracy before sharing widely.</p>
+    </div>
+
+    <section class="faq">
+      <h2>Frequently asked questions</h2>
+      <details open>
+        <summary>Is vertigo dangerous?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Most vertigo comes from the inner ear and is not dangerous, though it can be distressing and affect daily activities like driving or climbing stairs. Vertigo is more concerning when it comes with the red-flag symptoms listed above, which need emergency evaluation.</p>
+      </details>
+      <details>
+        <summary>Does vertigo go away on its own?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Often, yes &mdash; but "on its own" can mean days for vestibular neuritis or indefinitely recurring for untreated BPPV. Getting the cause identified usually resolves it faster and more reliably than waiting it out.</p>
+      </details>
+      <details>
+        <summary>What's the difference between dizziness and vertigo?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Vertigo specifically means a spinning or tilting sensation. "Dizziness" is a broader word that also covers lightheadedness (feeling faint) and general unsteadiness on your feet, which have a different set of causes.</p>
+      </details>
+      <details>
+        <summary>Do I need a brain scan for vertigo?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Not routinely. For typical BPPV, clinical guidelines specifically recommend against routine imaging &mdash; the diagnosis is made by history and a simple positional test in clinic. Imaging is reserved for cases where the history or examination suggests a different cause.</p>
+      </details>
+      <details>
+        <summary>Can BPPV come back after treatment?<span class="chev">&#9660;</span></summary>
+        <p class="ans">Yes, it can recur, sometimes months or years later. Many patients improve within one to three repositioning sessions for a given episode, and the same manoeuvre can be repeated if it comes back.</p>
+      </details>
+    </section>
+
+    <section>
+      <h2>Continue reading</h2>
+      <div class="related">
+        <a class="rel-link" href="https://drbibinent.com/vertigo-balance/" target="_blank" rel="noopener">
+          <span><span class="t">Vertigo &amp; Balance Care</span><br><span class="s">Full detail on BPPV, vestibular migraine, Ménière's disease, PPPD and treatment</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+        <a class="rel-link" href="https://drbibinent.com/ear-surgery-eardrum/" target="_blank" rel="noopener">
+          <span><span class="t">Ear Surgery &amp; Hearing</span><br><span class="s">For dizziness that comes with hearing change or ear discharge</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+        <a class="rel-link" href="https://wa.me/919645564883?text=Hello%20Doctor%2C%20I%20would%20like%20to%20book%20a%20vertigo%20consultation." target="_blank" rel="noopener">
+          <span><span class="t">Book a consultation</span><br><span class="s">Pala or Sunrise Hospital, Erattupetta &middot; via WhatsApp</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="card author">
+        <div class="avatar">BB</div>
+        <div>
+          <div class="author-name">Dr. Bibin Baby</div>
+          <div class="author-cred">MBBS &middot; MS (ENT) &middot; DNB (ENT) &middot; AVISA International Programme in Vestibular Medicine</div>
+          <p class="author-note">Written and medically reviewed by Dr. Bibin Baby, Consultant ENT Surgeon practising in Pala and at Sunrise Hospital, Erattupetta, Kottayam, with specific training in vestibular medicine. This page is general health information, not a substitute for a personal medical consultation. If you have the emergency symptoms listed above, seek urgent care immediately.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="refs">
+      <h2>References</h2>
+      <ol>
+        <li>NHS. <em>Vertigo.</em> <a href="https://www.nhs.uk/conditions/vertigo/" target="_blank" rel="noopener">nhs.uk/conditions/vertigo</a></li>
+        <li>NHS. <em>Dizziness.</em> <a href="https://www.nhs.uk/conditions/dizziness" target="_blank" rel="noopener">nhs.uk/conditions/dizziness</a></li>
+        <li>Bhattacharyya N, et al. <em>Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update).</em> Otolaryngology&ndash;Head and Neck Surgery, 2017 (American Academy of Otolaryngology&ndash;Head and Neck Surgery Foundation). <a href="https://pubmed.ncbi.nlm.nih.gov/28248609/" target="_blank" rel="noopener">pubmed.ncbi.nlm.nih.gov/28248609</a></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="art">
+    <p>&copy; 2026 Dr. Bibin Baby &mdash; ENT Consultation, Pala &amp; Erattupetta. This article is general health information and does not replace an in-person medical consultation.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  function pageUrl(){ return location.href; }
+  function pageTitle(){ return document.title || "Why Do I Feel Dizzy?"; }
+
+  var wa = document.getElementById('waShare');
+  wa.addEventListener('click', function(e){
+    e.preventDefault();
+    var text = pageTitle() + " — a quick read on vertigo and dizziness causes from Dr. Bibin Baby, ENT.\n" + pageUrl();
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  var copyLabel = document.getElementById('copyLabel');
+  copyBtn.addEventListener('click', function(){
+    var url = pageUrl();
+    function done(ok){
+      copyLabel.textContent = ok ? 'Copied!' : 'Copy failed';
+      copyBtn.classList.toggle('copied', ok);
+      setTimeout(function(){ copyLabel.textContent = 'Copy link'; copyBtn.classList.remove('copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){done(true)}).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(true);
+      }catch(err){ done(false); }
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "headline": "Why Do I Feel Dizzy? Common Causes of Vertigo, Explained",
+  "description": "Vertigo and dizziness explained by ENT surgeon Dr. Bibin Baby, Pala: BPPV, vestibular neuritis, Meniere's disease, vestibular migraine, PPPD and when to seek care.",
+  "about": [{"@type":"MedicalCondition","name":"Vertigo"},{"@type":"MedicalCondition","name":"Benign paroxysmal positional vertigo"}],
+  "author": {"@type":"Physician","name":"Dr. Bibin Baby","jobTitle":"Consultant ENT Surgeon"},
+  "reviewedBy": {"@type":"Physician","name":"Dr. Bibin Baby"},
+  "datePublished": "2026-12-03",
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"Is vertigo dangerous?","acceptedAnswer":{"@type":"Answer","text":"Most vertigo comes from the inner ear and is not dangerous, though it can be distressing. It is more concerning alongside red-flag neurological symptoms, which need emergency evaluation."}},
+      {"@type":"Question","name":"Does vertigo go away on its own?","acceptedAnswer":{"@type":"Answer","text":"Often yes, but timelines vary widely by cause. Identifying the cause usually resolves it faster than waiting it out."}},
+      {"@type":"Question","name":"What is the difference between dizziness and vertigo?","acceptedAnswer":{"@type":"Answer","text":"Vertigo is a spinning or tilting sensation specifically. Dizziness is a broader term that also includes lightheadedness and general unsteadiness."}},
+      {"@type":"Question","name":"Do I need a brain scan for vertigo?","acceptedAnswer":{"@type":"Answer","text":"Not routinely. Typical BPPV is diagnosed clinically; guidelines recommend against routine imaging for straightforward cases."}},
+      {"@type":"Question","name":"Can BPPV come back after treatment?","acceptedAnswer":{"@type":"Answer","text":"Yes, it can recur. Many patients improve within one to three repositioning sessions per episode."}}
+    ]
+  }
+}
+</script>
+<!-- Note for whoever maintains drbibinent.com: this JSON-LD and the page markup
+     are written to be dropped into a /blog/ or article template once one exists.
+     Set "url" and canonical to the real published path, and link provider/author
+     to the site-wide Physician @id (https://drbibinent.com/#physician) instead
+     of repeating it here, matching the pattern used on the other service pages. -->

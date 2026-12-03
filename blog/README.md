@@ -1,0 +1,53 @@
+# Weekly blog — Dr. Bibin Baby ENT
+
+A running archive of the weekly WhatsApp blog posts. Each post is published as a
+private, shareable Claude Artifact (link sent to Dr. Bibin each week) and a copy
+is committed here so there's a durable, version-controlled record — ready to hand
+to whoever maintains drbibinent.com if/when a `/blog/` section is built there.
+
+**Schedule:** a draft is prepared every **Sunday, ~5:42pm IST**. Dr. Bibin names
+the week's topic in chat; Claude researches it (citing real, authoritative
+sources only), writes it, publishes it as an Artifact link, and commits the
+HTML here.
+
+**Template:** `_template.html` has the full design system (fonts, colors, dark
+mode, share/copy buttons, JSON-LD shape) extracted from the first post. Copy it
+to `<YYYY-MM-DD>-<slug>.html` and fill in the marked sections — don't rebuild
+the CSS/JS from scratch each week.
+
+## Review checklist (every post, before it's shared)
+
+- [ ] Medical claims checked against a cited, authoritative source (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA, etc.) — never invented
+- [ ] Malayalam summary reviewed by Dr. Bibin for accuracy (flagged on-page until confirmed)
+- [ ] No placeholder text (registration numbers, etc.) — omit rather than invent
+- [ ] Internal links point to real, live drbibinent.com pages
+- [ ] "Updated" date is correct
+- [ ] Artifact published and link sent to Dr. Bibin
+- [ ] HTML copied into this folder and pushed
+
+## Topic log
+
+Keep this table updated each week so topics aren't repeated and the content-gap
+list from the Nov 2026 SEO audit (`../seo-reports/2026-11-website-seo-audit.md`)
+gets worked through over time.
+
+| Date | Topic | File | Live page it supports |
+|---|---|---|---|
+| 2026-12-03 | Why Do I Feel Dizzy? Common Causes of Vertigo | `2026-12-03-why-do-i-feel-dizzy.html` | `/vertigo-balance/` |
+
+### Suggested topics not yet covered (from the SEO audit's content-gap list)
+
+These are candidates if Dr. Bibin wants a suggestion on a given week — not a
+requirement, since topics are chosen weekly in chat:
+
+- Hearing loss & when to get a hearing test
+- Tinnitus (ringing in the ears)
+- Sinusitis vs. a common cold — telling them apart
+- Nasal allergy / allergic rhinitis
+- Ear wax: when it's fine to leave it, when to get it removed
+- Ear infections in children
+- Is my child's snoring a problem? (mouth breathing, adenoids)
+- Hoarseness that doesn't go away
+- BPPV / the Epley manoeuvre, in more depth
+- Vestibular migraine explained
+- PPPD (persistent postural-perceptual dizziness)

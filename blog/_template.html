@@ -1,0 +1,253 @@
+<!--
+  REUSABLE WEEKLY BLOG TEMPLATE — Dr. Bibin Baby ENT
+  =====================================================
+  This is the design system extracted from the first post
+  (2026-12-03-why-do-i-feel-dizzy.html). Copy this file to
+  blog/<YYYY-MM-DD>-<slug>.html and fill in the marked sections.
+  Keep the CSS/JS/share mechanism as-is — only the content
+  inside <main> (and the <title>/<meta>/JSON-LD text) changes.
+
+  Fonts/colors intentionally match the live site's condition
+  pages (Sora headings, Figtree body, Noto Sans Malayalam,
+  royal-blue accent) so this is ready to drop onto
+  drbibinent.com/blog/ once that section exists.
+
+  CHECKLIST BEFORE SHARING EACH WEEK:
+  [ ] Medical facts checked against a cited, authoritative source (WebSearch)
+  [ ] Malayalam summary reviewed by Dr. Bibin for accuracy
+  [ ] No invented statistics, registration numbers, or specific claims
+  [ ] Internal links point to real, live drbibinent.com pages
+  [ ] Reviewed-by-doctor line updated with the correct date
+  [ ] Published as a Claude Artifact, link sent for sharing
+  [ ] Copied into this blog/ folder and pushed
+-->
+<title><!-- PAGE TITLE: short, question-style is fine, e.g. "Is My Child's Snoring a Problem?" --></title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F7F9FC; --surface:#FFFFFF; --line:#E2E8F0;
+    --ink:#0F172A; --ink-soft:#475569; --ink-faint:#64748B;
+    --accent:#2563EB; --accent-deep:#1D4ED8; --accent-soft:#EFF6FF;
+    --warn-bg:#FFFBEB; --warn-line:#FCD34D; --warn-ink:#92400E;
+    --chip-bg:#F1F5F9;
+    --font-head:'Sora',system-ui,sans-serif; --font-body:'Figtree',system-ui,sans-serif; --font-ml:'Noto Sans Malayalam','Figtree',sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0B1220; --surface:#121B2E; --line:#223049;
+      --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+      --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+      --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+      --chip-bg:#17233A;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1220; --surface:#121B2E; --line:#223049;
+    --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+    --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+    --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+    --chip-bg:#17233A;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.7;font-size:16px;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:var(--font-head);color:var(--ink);line-height:1.25;text-wrap:balance;margin:0}
+  .wrap{max-width:680px;margin:0 auto;min-width:0}
+
+  .topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+  .topbar-row{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+  .brand{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:700;font-size:.92rem;color:var(--ink-soft);min-width:0}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .share-row{display:flex;gap:8px;flex:none}
+  .btn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 14px;font-family:var(--font-body);font-weight:600;font-size:.85rem;border:1px solid transparent;cursor:pointer;text-decoration:none;white-space:nowrap}
+  .btn-wa{background:#25D366;color:#06210F}
+  .btn-wa:hover{background:#1FBE5C}
+  .btn-ghost{background:var(--chip-bg);color:var(--ink-soft);border-color:var(--line)}
+  .btn-ghost:hover{color:var(--ink)}
+  .btn svg{width:15px;height:15px;flex:none}
+  .copied{color:var(--accent-deep)}
+
+  header.art{padding-top:34px;padding-bottom:8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-head);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);background:var(--accent-soft);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+  h1{font-size:clamp(1.7rem,5.5vw,2.5rem);font-weight:800;letter-spacing:-0.01em}
+  .dek{color:var(--ink-soft);font-size:1.08rem;margin-top:12px;max-width:62ch}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;color:var(--ink-faint);font-size:.88rem}
+  .byline b{color:var(--ink-soft);font-weight:600}
+  .byline .sep{opacity:.5}
+
+  main{padding-top:8px;padding-bottom:50px}
+  section{margin-top:38px}
+  h2{font-size:1.35rem;font-weight:700;margin-bottom:14px}
+  h3{font-size:1.08rem;font-weight:700;color:var(--accent-deep);margin:20px 0 8px}
+  p{margin:0 0 14px;color:var(--ink-soft);max-width:65ch}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 14px;padding-left:1.2em;color:var(--ink-soft);max-width:65ch}
+  li{margin-bottom:6px}
+  strong{color:var(--ink)}
+
+  .lede{font-size:1.08rem}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+
+  .cause{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:18px}
+  .cause:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+  .cause-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);background:var(--chip-bg);border-radius:6px;padding:3px 8px;margin-bottom:6px}
+
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:16px;padding:20px 22px;color:var(--warn-ink)}
+  .warn h2{color:var(--warn-ink);display:flex;align-items:center;gap:8px}
+  .warn p,.warn li{color:var(--warn-ink)}
+  .warn svg{width:20px;height:20px;flex:none}
+
+  .ml{font-family:var(--font-ml);background:var(--accent-soft);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .ml p{color:var(--ink-soft)}
+  .ml-note{font-family:var(--font-body);font-size:.78rem;color:var(--ink-faint);margin-top:10px;font-style:italic}
+
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq details:last-child{border-bottom:none}
+  .faq summary{font-family:var(--font-head);font-weight:600;font-size:.98rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev{transition:transform .18s;flex:none;color:var(--ink-faint)}
+  .faq details[open] summary .chev{transform:rotate(180deg)}
+  .faq .ans{margin-top:10px;color:var(--ink-soft)}
+
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:800;flex:none}
+  .author-name{font-family:var(--font-head);font-weight:700;color:var(--ink)}
+  .author-cred{color:var(--ink-faint);font-size:.88rem;margin-top:2px}
+  .author-note{color:var(--ink-soft);font-size:.92rem;margin-top:10px}
+
+  .refs ol{padding-left:1.3em;color:var(--ink-soft)}
+  .refs li{margin-bottom:8px;font-size:.92rem}
+
+  .related{display:flex;flex-direction:column;gap:10px}
+  .rel-link{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;color:var(--ink)}
+  .rel-link:hover{border-color:var(--accent)}
+  .rel-link .t{font-weight:600;font-size:.95rem}
+  .rel-link .s{color:var(--ink-faint);font-size:.82rem}
+  .rel-link svg{flex:none;color:var(--ink-faint);width:16px;height:16px}
+
+  footer.art{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--ink-faint);font-size:.82rem}
+  footer.art p{color:var(--ink-faint);max-width:none}
+
+  @media (max-width:480px){
+    .brand span{display:none}
+    .btn{padding:8px 11px;font-size:.8rem}
+  }
+</style>
+
+<div class="topbar">
+  <div class="topbar-row">
+    <div class="brand"><span class="dot"></span><span>Dr. Bibin Baby &middot; ENT, Pala</span></div>
+    <div class="share-row">
+      <a class="btn btn-wa" id="waShare" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.5-3-.3-.4.3-.4.8-1.4.1-.2 0-.4 0-.5C11 9.6 10.5 8.3 10.3 7.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1 1.5-1 2.6.2 1.7 1.2 3.4 2.8 5 2.2 2.2 3.8 2.9 6 3.6.6.2 1.1.2 1.5.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+        Share
+      </a>
+      <button class="btn btn-ghost" id="copyBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        <span id="copyLabel">Copy link</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="art">
+    <span class="eyebrow"><!-- CATEGORY e.g. "Patient Guide · Hearing" --></span>
+    <h1><!-- H1: same as title, can be slightly fuller --></h1>
+    <p class="dek"><!-- One-sentence hook / the single most useful takeaway --></p>
+    <div class="byline">
+      <b>Dr. Bibin Baby</b> &middot; Consultant ENT Surgeon
+      <span class="sep">&middot;</span> <!-- N --> min read
+      <span class="sep">&middot;</span> Updated <!-- DATE -->
+    </div>
+  </header>
+
+  <main>
+    <!--
+      BODY STRUCTURE (reuse section/.card/.cause patterns as needed):
+      1. <section> opening paragraph(s) — define the problem, set expectations
+      2. <section><div class="card"> one <div class="cause"> block per
+         sub-condition/sub-topic, with <h3> + <p>
+      3. <section> "why a proper assessment matters" — ties back to booking
+      4. <div class="warn"> red-flag / emergency callout — only if genuinely
+         applicable to this topic (not every topic needs one)
+      5. <section> "what an assessment/visit involves" with internal link
+      6. <div class="ml"> Malayalam summary — ALWAYS include ml-note asking
+         for Dr. Bibin's review
+      7. <section class="faq"> 4-6 question/answer pairs
+      8. <section> "Continue reading" — .related links to real live pages
+         + WhatsApp booking link
+      9. <section><div class="card author"> — standard author box, reuse as-is
+      10. <section class="refs"> — only cite sources actually looked up this
+          session (NHS, AAO-HNS/entnet.org, Cochrane, StatPearls, ICMR/IMA,
+          etc.) — never invent a reference
+    -->
+  </main>
+
+  <footer class="art">
+    <p>&copy; 2026 Dr. Bibin Baby &mdash; ENT Consultation, Pala &amp; Erattupetta. This article is general health information and does not replace an in-person medical consultation.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  function pageUrl(){ return location.href; }
+  function pageTitle(){ return document.title || "ENT Health Guide"; }
+
+  var wa = document.getElementById('waShare');
+  wa.addEventListener('click', function(e){
+    e.preventDefault();
+    var text = pageTitle() + " — from Dr. Bibin Baby, ENT.\n" + pageUrl();
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  var copyLabel = document.getElementById('copyLabel');
+  copyBtn.addEventListener('click', function(){
+    var url = pageUrl();
+    function done(ok){
+      copyLabel.textContent = ok ? 'Copied!' : 'Copy failed';
+      copyBtn.classList.toggle('copied', ok);
+      setTimeout(function(){ copyLabel.textContent = 'Copy link'; copyBtn.classList.remove('copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){done(true)}).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(true);
+      }catch(err){ done(false); }
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+<!--
+  MedicalWebPage + FAQPage JSON-LD — copy the shape from
+  2026-12-03-why-do-i-feel-dizzy.html and fill in headline,
+  description, about[], datePublished and the FAQ entries for
+  this topic. Keep author/reviewedBy as Dr. Bibin Baby, Physician.
+-->
+</script>
+<!-- Note for whoever maintains drbibinent.com: this JSON-LD and the page markup
+     are written to be dropped into a /blog/ or article template once one exists.
+     Set "url" and canonical to the real published path, and link provider/author
+     to the site-wide Physician @id (https://drbibinent.com/#physician) instead
+     of repeating it here, matching the pattern used on the other service pages. -->
