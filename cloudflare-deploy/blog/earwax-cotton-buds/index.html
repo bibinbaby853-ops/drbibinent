@@ -47,6 +47,13 @@ a{color:var(--royal-ink)}
 .hero h1{font-size:clamp(1.5rem,5vw,2.1rem);margin-top:10px;font-weight:700}
 .hero .ml{color:#C9D6F5;font-size:1rem;margin-top:8px;font-weight:600}
 .hero p{color:#C9D6F5;margin-top:12px;font-size:.97rem;max-width:60ch}
+.share-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.share-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;font-weight:700;font-size:.85rem;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:"Figtree",sans-serif;line-height:1}
+.share-btn svg{width:15px;height:15px;flex:none}
+.share-wa{background:#16A34A;color:#fff}
+.share-fb{background:#1877F2;color:#fff}
+.share-copy{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.32)}
+.share-copy.copied{background:var(--gold);border-color:var(--gold)}
 .crumb{font-size:.78rem;color:#9DB4F7;margin-bottom:12px}
 .crumb a{color:#9DB4F7;text-decoration:none}
 main{padding:8px 0 40px}
@@ -96,6 +103,20 @@ footer a{color:#E9D9A5}
   <h1>Stop Using Cotton Buds — Here's What Earwax Is Actually For</h1>
   <div class="ml" lang="ml">കോട്ടൺ ബഡ്സ് ഉപയോഗിക്കുന്നത് നിർത്തൂ</div>
   <p>It's one of the most common habits in any Kerala bathroom cabinet, and one of the most common reasons people end up in an ENT clinic. Here's why doctors keep saying the same thing about it.</p>
+  <div class="share-row">
+    <a class="share-btn share-wa" href="https://wa.me/?text=Stop%20Using%20Cotton%20Buds%20%E2%80%94%20Here%27s%20What%20Earwax%20Is%20Actually%20For%20%E2%80%94%20from%20Dr.%20Bibin%20Baby%2C%20ENT.%0Ahttps%3A%2F%2Fdrbibinent.com%2Fblog%2Fearwax-cotton-buds%2F" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.5-3-.3-.4.3-.4.8-1.4.1-.2 0-.4 0-.5C11 9.6 10.5 8.3 10.3 7.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1 1.5-1 2.6.2 1.7 1.2 3.4 2.8 5 2.2 2.2 3.8 2.9 6 3.6.6.2 1.1.2 1.5.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+      WhatsApp
+    </a>
+    <a class="share-btn share-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdrbibinent.com%2Fblog%2Fearwax-cotton-buds%2F" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.4c0-.9.2-1.5 1.6-1.5H16V4.2C15.7 4.1 14.7 4 13.5 4c-2.4 0-4 1.5-4 4.1v2.4H7v3h2.5V21h4Z"/></svg>
+      Facebook
+    </a>
+    <button class="share-btn share-copy" type="button" id="copyLinkBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span id="copyLinkLabel">Copy link</span>
+    </button>
+  </div>
 </div></div>
 
 <main class="wrap">
@@ -185,5 +206,33 @@ footer a{color:#E9D9A5}
   <div class="fsoc" style="margin:4px 0 12px">Follow: <a href="https://www.instagram.com/dr.bibin/" target="_blank" rel="noopener">Instagram</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/drbibinent" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/bibin-baby-75a553154" target="_blank" rel="noopener">LinkedIn</a></div>
 <div style="margin-bottom:10px;font-size:.84rem">Dr. Bibin Baby, MBBS, MS (ENT), DNB (ENT) &middot; Registration number 66908, Kerala State Medical Council (KSMC)</div><a href="/">Back to drbibinent.com</a> &nbsp;·&nbsp; <a href="/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="/terms/">Terms</a> &nbsp;·&nbsp; <a href="/disclaimer/">Medical disclaimer</a>
 </div></footer>
+<script>
+(function(){
+  var btn = document.getElementById('copyLinkBtn');
+  var label = document.getElementById('copyLinkLabel');
+  if(!btn) return;
+  btn.addEventListener('click', function(){
+    var url = location.href;
+    function done(ok){
+      label.textContent = ok ? 'Copied!' : 'Copy failed';
+      btn.classList.toggle('copied', ok);
+      setTimeout(function(){ label.textContent = 'Copy link'; btn.classList.remove('copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){done(true)}).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(true);
+      }catch(err){ done(false); }
+    }
+  });
+})();
+</script>
 </body>
 </html>
