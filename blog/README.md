@@ -70,43 +70,64 @@ only to *other Journal articles* and the Journal index, never to a paid
 service page — that distinction is what the restriction is actually about,
 not cross-links in general.
 
-**NMC compliance audit (3 Dec 2026)** — checked against the NMC's official
-notice text and secondary reporting (the guideline's own PDF, Medical
-Dialogues' coverage of the photograph/testimonial/paid-ranking provisions,
-and Reg 6.1.1/6.1.2 of the 2002 Code of Ethics Regulations, which the
-guideline incorporates by reference), now that the Journal has grown
+**NMC compliance audit (3 Dec 2026)** — first pass checked against
+secondary reporting; **re-verified the same day against the actual signed
+PDF** (Dr. Bibin supplied `R-13014/01/2024-Ethics`, dated 06/10/2026,
+"Guidelines on Ethical Advertising and Public Communication by
+Hospitals/Medical Institutions and Registered Medical Practitioners," all
+13 pages read in full), now that the Journal has grown
 (`earwax-cotton-buds`, `winter-ent-care`, `vestibular-migraine`, 3 category
 pages, author page) and the main site (`cloudflare-deploy/site/`) was
 reframed to lead with conditions rather than surgery:
-- ✅ No patient testimonials, no "best/No.1/guaranteed/success rate" boast
-  language, no discount or urgency ("limited slots", "book now") copy
-  anywhere on the Journal or the main site — checked by grep across both.
-- ✅ Reg 6.1.1's "shall not boast of cases, operations, cures" — the one
-  "highly successful" phrase on `voice-swallowing/index.html` describes
-  general early-laryngeal-cancer treatment outcomes (a factual clinical
-  point), not Dr. Bibin's personal results, so it doesn't read as boasting.
-- ✅ Doctor disclosure (name, qualifications, registration number 66908,
-  KSMC) present on every Journal page and every main-site page's footer,
-  plus in structured data — satisfies the "RMP must disclose identity and
-  registration on electronic media" requirement.
-- ✅ Appointment CTAs (WhatsApp/call/directions) only appear on the
-  homepage and the 8 service/procedure pages, never on a Journal article —
-  consistent with treating the homepage and service pages as the
-  institution's own factual listing (permitted) and the Journal as pure
-  health education (where a CTA would risk converting it into
-  solicitation, per §8.3.ii).
+- ✅ No patient testimonials, endorsements or reviews (Explanation V,
+  §8.1.ii/xi); no "guaranteed cures/best doctors/No.1 specialist/100%
+  success/miracle/exclusive cure" or comparative-superiority language
+  (§8.1.iii, §8.1.ix); no discounts, coupons, cashback or limited-period
+  offers (§8.1.x); no fear-based/urgency marketing copy (§8.1.i) — checked
+  by grep across the Journal and the main site. (The "Seek urgent care
+  if…" safety-netting lines on `vertigo-balance`, `pediatric-ent` and
+  `sinus-surgery-fess` are clinical red-flag advice, not marketing urgency,
+  so they don't implicate §8.1.i.)
+- ✅ §8.1.v (no publishing cases/surgical results/before-and-after photos
+  for promotion): the one "before-and-after comparison" phrase on
+  `sinus-surgery-fess/index.html` refers to a validated symptom
+  questionnaire (SNOT-22) score, not a patient photograph, so it isn't the
+  practice this clause targets.
+- ✅ §9.2 / Reg 6.1.1 (photograph/image of an RMP not permitted where it
+  constitutes self-advertisement, solicitation or promotional publicity) —
+  the one "highly successful" phrase on `voice-swallowing/index.html`
+  describes general early-laryngeal-cancer treatment outcomes (a factual
+  clinical point), not Dr. Bibin's personal results, so it doesn't read as
+  boasting under Reg 6.1.1.
+- ✅ Explanation III/IV (RMP/institution must disclose name, qualifications,
+  registration status and SMR/NMR number on electronic media posts) —
+  present on every Journal page and every main-site page's footer, plus in
+  structured data (registration number 66908, KSMC).
+- ✅ §8.3.i/iii and §9.1 (institutions may disseminate factual contact
+  details; a doctor-directory page serving a patient-information function
+  is "materially distinct from a paid or promotional advertisement") —
+  appointment CTAs (WhatsApp/call/directions) are plain factual contact
+  links with no urgency or inducement wording, and appear only on the
+  homepage and the 8 service/procedure pages, never on a Journal article,
+  consistent with §8.3.ii's bar on converting factual information into
+  solicitation via the form/medium/frequency of communication.
 - ✅ **Fixed (3 Dec 2026):** the main site's `og:image`/`twitter:image`
   (homepage and all 8 procedure pages) previously pointed to Dr. Bibin's
-  personal photo (`images/dr-bibin-og.jpg`). Flagged by this audit, then
-  fixed on Dr. Bibin's confirmation ("Yes, remove it"): all 9 pages now use
-  new branded navy/gold share cards (`images/og/<slug>.jpg`, no photo),
-  matching the Journal's existing convention, at the correct 1200×630
+  personal photo (`images/dr-bibin-og.jpg`) — the exact use §9.2 flags as
+  needing care (an RMP's photo used in promotional material). Fixed on Dr.
+  Bibin's confirmation ("Yes, remove it"): all 9 pages now use new branded
+  navy/gold share cards (`images/og/<slug>.jpg`, no photo), matching the
+  Journal's existing convention, at the correct 1200×630
   `summary_large_image` size (previously 520×650 `summary`). Deployed and
   verified live.
 - Not addressed by this audit (no occurrence found, so nothing to fix):
-  AI-generated promotional content, paid platform rankings, patient
-  referral commissions — none of these apply to a static, self-hosted site
-  with no third-party directory listing involved.
+  AI-generated promotional content requiring a source mark (§7.2), paid
+  platform rankings (§9.4), patient referral commissions (§8.1.vii),
+  manipulated followers/reviews/rankings (§8.1.xii) — none of these apply
+  to a static, self-hosted site with no third-party directory listing
+  involved. The original PDF is saved at
+  `blog/reference/nmc-ethics-guidelines-2026-10-06.pdf` for future
+  reference.
 
 ## Review checklist (every post, before it's shared)
 
