@@ -207,7 +207,7 @@
   var wa = document.getElementById('waShare');
   wa.addEventListener('click', function(e){
     e.preventDefault();
-    var text = pageTitle() + " — from Dr. Bibin Baby, ENT.\n" + pageUrl();
+    var text = pageTitle() + "\n" + pageUrl();
     window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
   });
 
