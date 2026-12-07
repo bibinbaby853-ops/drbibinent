@@ -14,6 +14,7 @@
   --teal:#7C9473; --teal-deep:#4F6346; --teal-soft:#E8EDE2;
   --amber-deep:#8A5A1F; --amber-soft:#F4E8D2;
   --violet-deep:#7A3B5E; --violet-soft:#F3E3EC;
+  --blue-deep:#2C5F7A; --blue-soft:#DCE8EC;
   --gold:#B7912E;
   --serif:"Lora",serif; --serif-ml:"Noto Serif Malayalam",serif;
   --sans:"Figtree",system-ui,sans-serif; --sans-ml:"Noto Sans Malayalam",sans-serif;
@@ -84,6 +85,7 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 .cat-ear,.cat-otology{color:var(--teal-deep);background:var(--teal-soft)}
 .cat-winter,.cat-seasonal{color:var(--amber-deep);background:var(--amber-soft)}
 .cat-vertigo{color:var(--violet-deep);background:var(--violet-soft)}
+.cat-pediatric{color:var(--blue-deep);background:var(--blue-soft)}
 .j-post h3{font-family:var(--serif);font-size:1.4rem;font-weight:600;color:var(--charcoal);margin-bottom:8px;line-height:1.3}
 .j-post:hover h3{color:var(--teal-deep)}
 .j-post p{font-size:.96rem;color:var(--charcoal-soft);margin-bottom:0}
@@ -143,6 +145,12 @@ body.journal{font-family:var(--sans);color:var(--ink);line-height:1.65;backgroun
 .j-article-body .j-lead{font-size:1.08rem;color:var(--ink)}
 .j-article-body .j-card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0;background:#fff;box-shadow:0 1px 2px rgba(16,27,51,.04),0 8px 24px -14px rgba(16,27,51,.14)}
 .j-article-body .j-card h3{margin-top:0}
+.j-table-wrap{overflow-x:auto;margin:6px 0 16px;border:1px solid var(--line);border-radius:12px}
+.j-cmp{width:100%;border-collapse:collapse;font-size:.92rem;min-width:420px}
+.j-cmp th,.j-cmp td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.j-cmp thead th{background:var(--paper-deep);color:var(--charcoal);font-family:var(--display);font-weight:600;font-size:.82rem}
+.j-cmp tbody th{color:var(--slate);font-weight:600;white-space:nowrap}
+.j-cmp tr:last-child td,.j-cmp tr:last-child th{border-bottom:none}
 .j-tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.04em;color:var(--teal-deep);background:var(--teal-soft);border-radius:6px;padding:3px 9px;margin-bottom:6px}
 .j-mlbox{background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:16px 18px;margin:18px 0}
 .j-mlbox h3{margin-top:0;color:var(--teal-deep);font-size:.95rem}
