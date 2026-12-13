@@ -93,6 +93,17 @@ This is a one-line edit for whoever maintains the homepage file — not
 something in this `cloudflare-deploy/` folder, since it touches an existing
 live file rather than adding a new one.
 
+## Sitemap note (13 Dec 2026)
+
+The site is actually now deployed via the Cloudflare Workers API (see the
+root repo's `blog/README.md`), not the Pages direct-upload flow this file
+originally described, and `sitemap.xml` lives at `cloudflare-deploy/site/sitemap.xml`
+in git rather than only in a separate local deploy folder. When a new post
+is added, its URL is added there directly (and `/blog/`'s and its category's
+`lastmod` are bumped) rather than by following step 3 above by hand.
+`/blog/hearing-loss-when-to-test/` was added there on 13 Dec 2026 together
+with this week's post.
+
 ## Longer-term recommendation
 
 Because there's no git behind the live site, there's no history and no easy
