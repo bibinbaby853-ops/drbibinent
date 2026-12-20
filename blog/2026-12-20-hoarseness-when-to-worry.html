@@ -1,0 +1,277 @@
+<title>Hoarseness That Doesn't Go Away: Causes and When to Get It Checked</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F7F9FC; --surface:#FFFFFF; --line:#E2E8F0;
+    --ink:#0F172A; --ink-soft:#475569; --ink-faint:#64748B;
+    --accent:#2563EB; --accent-deep:#1D4ED8; --accent-soft:#EFF6FF;
+    --warn-bg:#FFFBEB; --warn-line:#FCD34D; --warn-ink:#92400E;
+    --chip-bg:#F1F5F9;
+    --font-head:'Sora',system-ui,sans-serif; --font-body:'Figtree',system-ui,sans-serif; --font-ml:'Noto Sans Malayalam','Figtree',sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0B1220; --surface:#121B2E; --line:#223049;
+      --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+      --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+      --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+      --chip-bg:#17233A;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0B1220; --surface:#121B2E; --line:#223049;
+    --ink:#EEF2F8; --ink-soft:#AEBBCF; --ink-faint:#8696B2;
+    --accent:#5B9BFF; --accent-deep:#7FB0FF; --accent-soft:#17233A;
+    --warn-bg:#2A2110; --warn-line:#8A6412; --warn-ink:#F5D784;
+    --chip-bg:#17233A;
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.7;font-size:16px;padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:var(--font-head);color:var(--ink);line-height:1.25;text-wrap:balance;margin:0}
+  .wrap{max-width:680px;margin:0 auto;min-width:0}
+  .topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:10px}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+  .topbar-row{max-width:680px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+  .brand{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:700;font-size:.92rem;color:var(--ink-soft);min-width:0}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .share-row{display:flex;gap:8px;flex:none}
+  .btn{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 14px;font-family:var(--font-body);font-weight:600;font-size:.85rem;border:1px solid transparent;cursor:pointer;text-decoration:none;white-space:nowrap}
+  .btn-wa{background:#25D366;color:#06210F}
+  .btn-wa:hover{background:#1FBE5C}
+  .btn-ghost{background:var(--chip-bg);color:var(--ink-soft);border-color:var(--line)}
+  .btn-ghost:hover{color:var(--ink)}
+  .btn svg{width:15px;height:15px;flex:none}
+  .copied{color:var(--accent-deep)}
+  header.art{padding-top:34px;padding-bottom:8px}
+  .eyebrow{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-head);font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-deep);background:var(--accent-soft);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+  h1{font-size:clamp(1.7rem,5.5vw,2.5rem);font-weight:800;letter-spacing:-0.01em}
+  .dek{color:var(--ink-soft);font-size:1.08rem;margin-top:12px;max-width:62ch}
+  .byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px;color:var(--ink-faint);font-size:.88rem}
+  .byline b{color:var(--ink-soft);font-weight:600}
+  .byline .sep{opacity:.5}
+  main{padding-top:8px;padding-bottom:50px}
+  section{margin-top:38px}
+  h2{font-size:1.35rem;font-weight:700;margin-bottom:14px}
+  h3{font-size:1.08rem;font-weight:700;color:var(--accent-deep);margin:20px 0 8px}
+  p{margin:0 0 14px;color:var(--ink-soft);max-width:65ch}
+  p:last-child{margin-bottom:0}
+  ul{margin:0 0 14px;padding-left:1.2em;color:var(--ink-soft);max-width:65ch}
+  li{margin-bottom:6px}
+  strong{color:var(--ink)}
+  .lede{font-size:1.08rem}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .warn{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:16px;padding:20px 22px;color:var(--warn-ink)}
+  .warn h2{color:var(--warn-ink);display:flex;align-items:center;gap:8px}
+  .warn p,.warn li{color:var(--warn-ink)}
+  .warn svg{width:20px;height:20px;flex:none}
+  .ml{font-family:var(--font-ml);background:var(--accent-soft);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .ml p{color:var(--ink-soft)}
+  .ml-note{font-family:var(--font-body);font-size:.78rem;color:var(--ink-faint);margin-top:10px;font-style:italic}
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq details:last-child{border-bottom:none}
+  .faq summary{font-family:var(--font-head);font-weight:600;font-size:.98rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .chev{transition:transform .18s;flex:none;color:var(--ink-faint)}
+  .faq details[open] summary .chev{transform:rotate(180deg)}
+  .faq .ans{margin-top:10px;color:var(--ink-soft)}
+  .author{display:flex;gap:14px;align-items:flex-start}
+  .avatar{width:48px;height:48px;border-radius:12px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:800;flex:none}
+  .author-name{font-family:var(--font-head);font-weight:700;color:var(--ink)}
+  .author-cred{color:var(--ink-faint);font-size:.88rem;margin-top:2px}
+  .author-note{color:var(--ink-soft);font-size:.92rem;margin-top:10px}
+  .refs ol{padding-left:1.3em;color:var(--ink-soft)}
+  .refs li{margin-bottom:8px;font-size:.92rem}
+  .related{display:flex;flex-direction:column;gap:10px}
+  .rel-link{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;text-decoration:none;color:var(--ink)}
+  .rel-link:hover{border-color:var(--accent)}
+  .rel-link .t{font-weight:600;font-size:.95rem}
+  .rel-link .s{color:var(--ink-faint);font-size:.82rem}
+  .rel-link svg{flex:none;color:var(--ink-faint);width:16px;height:16px}
+  footer.art{border-top:1px solid var(--line);margin-top:48px;padding:22px 0 40px;color:var(--ink-faint);font-size:.82rem}
+  footer.art p{color:var(--ink-faint);max-width:none}
+  @media (max-width:480px){ .brand span{display:none} .btn{padding:8px 11px;font-size:.8rem} }
+</style>
+
+<div class="topbar">
+  <div class="topbar-row">
+    <div class="brand"><span class="dot"></span><span>Dr. Bibin Baby &middot; ENT, Pala</span></div>
+    <div class="share-row">
+      <a class="btn btn-wa" id="waShare" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.5-3-.3-.4.3-.4.8-1.4.1-.2 0-.4 0-.5C11 9.6 10.5 8.3 10.3 7.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1 1.5-1 2.6.2 1.7 1.2 3.4 2.8 5 2.2 2.2 3.8 2.9 6 3.6.6.2 1.1.2 1.5.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 20.2 12 8.2 8.2 0 0 1 12 20.2z"/></svg>
+        Share
+      </a>
+      <button class="btn btn-ghost" id="copyBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+        <span id="copyLabel">Copy link</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="art">
+    <span class="eyebrow">Patient Guide &middot; Laryngology</span>
+    <h1>Hoarseness That Doesn't Go Away: Causes and When to Get It Checked</h1>
+    <p class="dek">Most hoarse voices settle on their own within a couple of weeks. Here's what usually causes hoarseness, what actually helps, and the point at which it needs a proper examination rather than more waiting.</p>
+    <div class="byline">
+      <b>Dr. Bibin Baby</b> &middot; Consultant ENT Surgeon
+      <span class="sep">&middot;</span> 6 min read
+      <span class="sep">&middot;</span> Updated 20 Dec 2026
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p class="lede">A hoarse or rough-sounding voice is one of the most common reasons people put off seeing a doctor &mdash; it rarely hurts, it's usually obvious why it started, and it usually gets better on its own. That's true most of the time. But "most of the time" is doing some work in that sentence, and knowing the few situations where a hoarse voice needs a proper look, rather than more waiting, is worth knowing before it comes up.</p>
+    </section>
+
+    <section>
+      <h2>What usually causes it</h2>
+      <p>The vast majority of hoarseness comes down to a short list of everyday causes:</p>
+      <ul>
+        <li><strong>Viral laryngitis</strong> &mdash; inflammation of the voice box from a cold or flu, the single most common cause, which typically clears within one to two weeks on its own</li>
+        <li><strong>Voice overuse or strain</strong> &mdash; shouting, singing or talking loudly for long periods, common in teachers, coaches, singers and call-centre workers</li>
+        <li><strong>Acid or throat reflux</strong> &mdash; stomach contents irritating the voice box, which can happen with little or no heartburn</li>
+        <li><strong>Smoking</strong> &mdash; a direct irritant to the vocal cords, and a reason to get any persistent hoarseness checked sooner</li>
+        <li><strong>Allergies and post-nasal drip</strong> &mdash; constant throat clearing and drainage can itself strain the voice</li>
+      </ul>
+      <p>Less often, hoarseness comes from vocal cord nodules or polyps (small growths from repeated strain), a nerve problem affecting the voice box, or thyroid surgery. Rarely, it's the first and only sign of a growth on the vocal cords themselves &mdash; which is exactly why duration matters more than how unwell someone otherwise feels.</p>
+    </section>
+
+    <section>
+      <h2>What actually helps</h2>
+      <ul>
+        <li><strong>Voice rest</strong> &mdash; talking less, and avoiding shouting or whispering (whispering strains the voice box more than speaking normally)</li>
+        <li><strong>Staying hydrated</strong> &mdash; plenty of water keeps the vocal cords' surface properly lubricated</li>
+        <li><strong>Avoiding smoke and irritants</strong>, including second-hand smoke</li>
+        <li><strong>Not clearing your throat repeatedly</strong> &mdash; it feels like it helps but mechanically irritates the vocal cords further; swallowing or sipping water works better</li>
+      </ul>
+      <p>Antibiotics don't help &mdash; most hoarseness is viral or due to strain, not bacterial, and clinical guidelines specifically advise against prescribing them routinely for this reason. If reflux seems to be a contributing factor, simple measures (avoiding large meals late at night, cutting back on caffeine and alcohol) can help, but starting reflux medication long-term is best guided by an examination rather than self-started indefinitely.</p>
+    </section>
+
+    <section>
+      <h2>When it's more than a cold</h2>
+      <p>As a working rule, hoarseness lasting more than about three weeks should be assessed by examining the vocal cords directly, regardless of how well someone otherwise feels. Clinical guidelines vary somewhat on the exact cutoff &mdash; generally two to four weeks, earlier for those with risk factors &mdash; but three weeks is a reasonable point to stop waiting. This isn't because hoarseness is usually dangerous; it's because early vocal cord cancer commonly presents as hoarseness alone, at a stage when treatment works very well, which is precisely why the threshold for a look exists.</p>
+    </section>
+
+    <div class="warn">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>Get checked promptly, without waiting three weeks, if hoarseness comes with</h2>
+      <p>Difficulty breathing, severe pain or difficulty swallowing, a lump or swelling in the neck, blood in the saliva or phlegm, or unexplained weight loss. These need assessment regardless of how long the hoarseness has lasted.</p>
+    </div>
+
+    <section>
+      <h2>Who should be extra prompt about it</h2>
+      <p>Current or former smokers, and anyone whose voice has never gone fully back to normal, should have a lower threshold for getting checked rather than waiting the full three weeks. The same goes for heavy voice users &mdash; teachers, singers, call-centre staff &mdash; whose hoarseness keeps recurring rather than resolving between episodes.</p>
+    </section>
+
+    <section>
+      <h2>What happens at the examination</h2>
+      <p>The standard way to look directly at the vocal cords is flexible laryngoscopy: a thin, flexible telescope is passed gently through the nose after a local anaesthetic spray, usually during the same consultation. It takes about two minutes, needs no sedation, and most people find it uncomfortable for only a few seconds rather than painful &mdash; it's possible to drive home and return to work straight afterwards. Imaging such as a scan is not usually needed before this direct look, and is not a substitute for it.</p>
+    </section>
+
+    <div class="ml">
+      <h2 style="font-family:var(--font-head)">ശബ്ദം പതർച്ച മാറാതിരുന്നാൽ</h2>
+      <p>ജലദോഷമോ ശബ്ദത്തിന്റെ അമിത ഉപയോഗമോ ആണ് മിക്കവാറും ശബ്ദം പരുക്കനാകാനുള്ള കാരണം, ഇത് സാധാരണയായി ഒന്നോ രണ്ടോ ആഴ്ചയ്ക്കുള്ളിൽ തനിയെ മാറും. ആന്റിബയോട്ടിക്കുകൾ ഇതിന് സഹായകമല്ല.</p>
+      <p><strong>എപ്പോൾ പരിശോധന വേണം:</strong> ശബ്ദം പതർച്ച മൂന്ന് ആഴ്ചയിലധികം നീണ്ടുനിന്നാൽ, അല്ലെങ്കിൽ ശ്വാസതടസ്സം, വിഴുങ്ങാൻ ബുദ്ധിമുട്ട്, കഴുത്തിൽ മുഴ, കഫത്തിൽ രക്തം എന്നിവ ഉണ്ടെങ്കിൽ ഉടൻ ഡോക്ടറെ കാണുക.</p>
+      <p class="ml-note">Malayalam summary drafted for convenience &mdash; please review this paragraph for accuracy before sharing widely.</p>
+    </div>
+
+    <section>
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary>Is a hoarse voice usually serious? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="ans">No. Most hoarseness follows a cold, flu or voice overuse and settles on its own within one to two weeks. It becomes worth checking when it lasts longer than that, keeps coming back, or appears alongside other symptoms.</p></details>
+        <details><summary>Do I need antibiotics for a hoarse voice? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="ans">Usually not. Most hoarseness is caused by a viral infection or voice strain, and antibiotics don't work against viruses. Clinical guidelines specifically advise against prescribing antibiotics routinely for hoarseness.</p></details>
+        <details><summary>Can acid reflux cause a hoarse voice without heartburn? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="ans">Yes, and it's common. Laryngopharyngeal reflux can irritate the voice box and cause hoarseness, a frequent need to clear the throat, or a lump-in-the-throat sensation, often without any heartburn at all &mdash; which is why it's sometimes missed or mistaken for an infection.</p></details>
+        <details><summary>How long is too long for a hoarse voice? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="ans">As a working rule, hoarseness lasting more than about three weeks should be examined, regardless of how well someone otherwise feels. Guidelines vary from two to four weeks depending on risk factors, but three weeks is a reasonable point to stop waiting and get it looked at &mdash; sooner if there are other red-flag symptoms.</p></details>
+        <details><summary>What happens at a voice and throat examination? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="ans">A flexible laryngoscopy is the standard way to look at the vocal cords directly. A thin flexible telescope is passed gently through the nose after a local anaesthetic spray, takes about two minutes, needs no sedation, and most people find it uncomfortable for only a few seconds rather than painful.</p></details>
+        <details><summary>Who should get a hoarse voice checked sooner rather than later? <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="m6 9 6 6 6-6"></path></svg></summary><p class="ans">Current or former smokers, heavy voice users such as teachers and singers, and anyone whose hoarseness comes with breathing difficulty, pain or difficulty swallowing, a lump in the neck, blood in the saliva or phlegm, or unexplained weight loss should be seen promptly rather than waiting out the usual few weeks.</p></details>
+      </div>
+    </section>
+
+    <section>
+      <h2>The main message</h2>
+      <p>Most hoarseness follows a cold or voice strain and settles on its own within a week or two, without antibiotics. The one threshold worth remembering is about three weeks &mdash; past that, or sooner if red-flag symptoms appear, it needs a direct look rather than more waiting.</p>
+    </section>
+
+    <section>
+      <h2>Continue reading</h2>
+      <div class="related">
+        <a class="rel-link" href="https://drbibinent.com/blog/hearing-loss-when-to-test/" target="_blank" rel="noopener">
+          <span><span class="t">Hearing Loss &amp; When to Get a Hearing Test</span><br><span class="s">Spotting hearing loss, the two main types, and when it's urgent</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+        <a class="rel-link" href="https://drbibinent.com/blog/" target="_blank" rel="noopener">
+          <span><span class="t">ENT Health Journal</span><br><span class="s">Browse all articles</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="card author">
+        <div class="avatar">BB</div>
+        <div>
+          <div class="author-name">Dr. Bibin Baby</div>
+          <div class="author-cred">MBBS &middot; MS (ENT) &middot; DNB (ENT) &middot; Reg. No. 66908, Kerala State Medical Council</div>
+          <p class="author-note">Written and medically reviewed by Dr. Bibin Baby, Consultant ENT Surgeon practising in Pala and at Sunrise Hospital, Erattupetta, Kottayam. This page is general health information, not a substitute for a personal medical consultation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="refs">
+      <h2>References</h2>
+      <ol>
+        <li>NHS. <em>Laryngitis.</em> <a href="https://www.nhs.uk/conditions/laryngitis/" target="_blank" rel="noopener">nhs.uk/conditions/laryngitis</a></li>
+        <li>American Academy of Otolaryngology&ndash;Head and Neck Surgery. <em>Clinical Practice Guideline: Hoarseness (Dysphonia), Update.</em> <a href="https://www.entnet.org/resource/aao-hnsf-updated-cpg-hoarseness-press-release-fact-sheet/" target="_blank" rel="noopener">entnet.org &mdash; hoarseness guideline</a></li>
+        <li>StatPearls (NCBI Bookshelf). <em>Dysphonia.</em> <a href="https://www.ncbi.nlm.nih.gov/books/NBK565881/" target="_blank" rel="noopener">ncbi.nlm.nih.gov/books/NBK565881</a></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="art">
+    <p>&copy; 2026 Dr. Bibin Baby &mdash; ENT Consultation, Pala &amp; Erattupetta. This article is general information and does not replace a visit to the doctor. If hoarseness is accompanied by breathing difficulty, severe pain, a neck lump, blood in the phlegm or unexplained weight loss, seek medical assessment promptly rather than waiting.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  function pageUrl(){ return location.href; }
+  function pageTitle(){ return document.title || "Hoarseness That Doesn't Go Away: Causes and When to Get It Checked"; }
+  var wa = document.getElementById('waShare');
+  wa.addEventListener('click', function(e){
+    e.preventDefault();
+    var text = pageTitle() + "\n" + pageUrl();
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+  var copyBtn = document.getElementById('copyBtn');
+  var copyLabel = document.getElementById('copyLabel');
+  copyBtn.addEventListener('click', function(){
+    var url = pageUrl();
+    function done(ok){
+      copyLabel.textContent = ok ? 'Copied!' : 'Copy failed';
+      copyBtn.classList.toggle('copied', ok);
+      setTimeout(function(){ copyLabel.textContent = 'Copy link'; copyBtn.classList.remove('copied'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){done(true)}).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(true);
+      }catch(err){ done(false); }
+    }
+  });
+})();
+</script>
